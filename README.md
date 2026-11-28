@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now: backend, frontend, full stack, mobile and platform roles. Check each job for the countries or time zones it accepts.
 
-**11,290 open right now · updated 2026-11-28.** The list below shows the 300 newest. Jobs come from
+**11,298 open right now · updated 2026-11-28.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -11,6 +11,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
 | **SigNoz** | [Product Manager, Open Source Growth](https://jobseveryhour.com/job/product-manager-open-source-growth-signoz/) | India or the US · Remote | — | 2026-11-28 |
+| **GDIT** | [Principal Project Controls Engineer](https://jobseveryhour.com/job/principal-project-controls-engineer-gdit/) | Any Location / Remote | $128K - $172K | 2026-11-28 |
 | **Terac** | [Game Developers: 30-Minute Interview on Platform Selection](https://jobseveryhour.com/job/game-developers-30-minute-interview-on-platform-selection-terac/) | United States · Remote | $105 an hour | 2026-11-27 |
 | **Terac** | [Game Developers: Paid Interview on Cross-Platform Porting Workflows](https://jobseveryhour.com/job/game-developers-paid-interview-on-cross-platform-porting-wor-terac/) | United States · Remote | $94 an hour | 2026-11-27 |
 | **Avra** | [Member of Technical Staff, Customer Data](https://jobseveryhour.com/job/member-of-technical-staff-customer-data-avra/) | São Paulo · Remote | — | 2026-11-27 |
@@ -43,6 +44,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **HireHawk** | [Associate Software Engineer (Remote), United States](https://jobseveryhour.com/job/associate-software-engineer-remote-united-states-hirehawk/) | Portland, Oregon, United States · Remote | $90K - $110K | 2026-11-27 |
 | **Weekday AI** | [Backend Developer](https://jobseveryhour.com/job/backend-developer-weekday-ai/) | India · Remote | — | 2026-11-27 |
 | **Helprise** | [Backend Engineer (Python)](https://jobseveryhour.com/job/backend-engineer-python-helprise/) | Wrocław, Lower Silesian Voivodeship, Poland · Remote | — | 2026-11-27 |
+| **Valnet Tech Sites** | [Android Police - Features Writer](https://jobseveryhour.com/job/android-police-features-writer-valnet-tech-sites-2/) | Remote | — | 2026-11-27 |
+| **Valnet Tech Sites** | [Android Police - News Writer](https://jobseveryhour.com/job/android-police-news-writer-valnet-tech-sites-2/) | Remote | — | 2026-11-27 |
 | **NVIDIA** | [Senior Product Engineer - Board Products](https://jobseveryhour.com/job/senior-product-engineer-board-products-nvidia-4/) | Vietnam, Remote | — | 2026-11-27 |
 | **Weekday AI** | [Game Designer, AI Expert](https://jobseveryhour.com/job/game-designer-ai-expert-weekday-ai/) | United States · Remote | $80 - $110 an hour | 2026-11-27 |
 | **Pfizer** | [Medical Communications and Content Solutions, Creative Graphics Designer Manager](https://jobseveryhour.com/job/medical-communications-and-content-solutions-creative-graphi-pfizer/) | India - Remote | — | 2026-11-27 |
@@ -307,9 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Globaldev Group** | [Senior C++ Engineer](https://jobseveryhour.com/job/senior-c-engineer-globaldev-group/) | Poland · Remote | — | 2026-11-25 |
 | **Flosum** | [Senior Node.js Developer (Belarus)](https://jobseveryhour.com/job/senior-node-js-developer-belarus-flosum-3/) | Belarus · Remote | — | 2026-11-25 |
 | **Flosum** | [Senior Node.js Developer (Belgium)](https://jobseveryhour.com/job/senior-node-js-developer-belgium-flosum-3/) | Belgium · Remote | — | 2026-11-25 |
-| **Flosum** | [Senior Node.js Developer (Netherlands)](https://jobseveryhour.com/job/senior-node-js-developer-netherlands-flosum-3/) | Netherlands · Remote | — | 2026-11-25 |
-| **Flosum** | [Senior Node.js Developer (Poland)](https://jobseveryhour.com/job/senior-node-js-developer-poland-flosum-3/) | Poland · Remote | — | 2026-11-25 |
-| **Flosum** | [Senior Node.js Developer (Portugal)](https://jobseveryhour.com/job/senior-node-js-developer-portugal-flosum-3/) | Portugal · Remote | — | 2026-11-25 |
 
 ## More
 
