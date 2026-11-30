@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now: backend, frontend, full stack, mobile and platform roles. Check each job for the countries or time zones it accepts.
 
-**11,244 open right now · updated 2026-11-29.** The list below shows the 300 newest. Jobs come from
+**11,234 open right now · updated 2026-11-30.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,10 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Infinisource Consulting Solutions** | [Cyber Security Architect (Air Force experience a plus)](https://jobseveryhour.com/job/cyber-security-architect-air-force-experience-a-plus-infinisource-consulting-solutions/) | Fairfax, VA, USA · Remote | — | 2026-11-29 |
+| **RunPod** | [Software Engineer (Full-Stack) - Mid to Senior Level](https://jobseveryhour.com/job/software-engineer-full-stack-multiple-levels-runpod/) | Remote - USA | $160K - $240K | 2026-11-30 |
+| **Crum & Forster** | [Senior Software Engineer, Quality & Automation](https://jobseveryhour.com/job/senior-software-engineer-quality-automation-crum-forster/) | GLASTONBURY, CT, US · Remote | — | 2026-11-29 |
+| **Crum & Forster** | [Full Stack .NET Software Engineer (Eatontown, NJ / Hybrid)](https://jobseveryhour.com/job/full-stack-net-software-engineer-eatontown-nj-hybrid-crum-forster/) | EATONTOWN, NJ, US; Remote, NJ, US | — | 2026-11-29 |
 | **Autodesk** | [Senior Back End Software Engineer - Fixed term for 6 months](https://jobseveryhour.com/job/senior-back-end-software-engineer-fixed-term-for-6-months-autodesk/) | Israel - Remote | — | 2026-11-29 |
 | **Voize** | [Founding Product Manager - US Remote](https://jobseveryhour.com/job/founding-product-manager-us-remote-voize/) | New York · Remote | $170K - $200K | 2026-11-28 |
 | **SigNoz** | [Product Manager, Open Source Growth](https://jobseveryhour.com/job/product-manager-open-source-growth-signoz/) | India or the US · Remote | — | 2026-11-28 |
@@ -59,13 +63,16 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Weekday AI** | [3D Creative Technologist, AI Expert](https://jobseveryhour.com/job/3d-creative-technologist-ai-expert-weekday-ai/) | United States · Remote | $80 - $110 an hour | 2026-11-27 |
 | **Yellow Card Financial** | [Quality Assurance Analyst](https://jobseveryhour.com/job/quality-assurance-analyst-yellow-card-financial/) | Remote | — | 2026-11-27 |
 | **Holycode** | [Senior QA Automation Engineer - bexio Team](https://jobseveryhour.com/job/senior-qa-automation-engineer-bexio-team-holycode/) | Remote | — | 2026-11-27 |
+| **Velixo** | [QA Engineer (Manual Testing)](https://jobseveryhour.com/job/qa-engineer-manual-testing-velixo/) | Remote | — | 2026-11-27 |
 | **RTX** | [Principal Specialist, Supplier Quality Engineer (Remote)](https://jobseveryhour.com/job/principal-specialist-supplier-quality-engineer-remote-rtx/) | US-TX-REMOTE | — | 2026-11-27 |
+| **Ehvert Engineering a Salas O'Brien** | [VDC Technical Lead (Ukraine)](https://jobseveryhour.com/job/vdc-technical-lead-ukraine-ehvert-engineering-a-salas-o-brien/) | Ukraine · Remote | — | 2026-11-27 |
 | **Lupus Consulting Zrt** | [Senior SAP PLM Consultant](https://jobseveryhour.com/job/senior-sap-plm-consultant-lupus-consulting-zrt/) | Remote | — | 2026-11-27 |
 | **Helprise** | [IT Project Manager - SAP Credit Management](https://jobseveryhour.com/job/it-project-manager-sap-credit-management-helprise/) | Kraków, Lesser Poland Voivodeship, Poland · Remote | — | 2026-11-27 |
 | **Emergn** | [Angular Developer](https://jobseveryhour.com/job/angular-developer-emergn/) | Portugal - Nationwide · Remote | — |  |
 | **Emergn** | [Senior Angular Developer](https://jobseveryhour.com/job/senior-angular-developer-emergn/) | Portugal - Nationwide · Remote | — |  |
 | **Fortrea** | [Statistical Programming Opportunities – SP II / Senior / Principal](https://jobseveryhour.com/job/statistical-programming-opportunities-sp-ii-senior-principal-fortrea/) | Warsaw; Remote Poland; Remote Slovakia | — | 2026-11-27 |
 | **European Dynamics** | [Senior Application Developer](https://jobseveryhour.com/job/senior-application-developer-european-dynamics-2/) | Strasbourg, Grand Est, France · Remote | — | 2026-11-27 |
+| **CLEAResult** | [Engineering Co-op](https://jobseveryhour.com/job/engineering-co-op-clearesult/) | Remote - Canada - ON | — | 2026-11-27 |
 | **GitLab** | [Enterprise Applications Engineer, Zendesk](https://jobseveryhour.com/job/enterprise-applications-engineer-zendesk-gitlab/) | Remote, United States | $86K - $146K | 2026-11-26 |
 | **Lavendo** | [Staff Software Engineer, Legal AI (SF/NYC/Chicago/Toronto)](https://jobseveryhour.com/job/staff-software-engineer-legal-ai-sf-nyc-chicago-toronto-lavendo/) | San Francisco · Remote | $231K - $340K | 2026-11-26 |
 | **Loopio** | [Senior Software Developer](https://jobseveryhour.com/job/senior-software-developer-loopio-2/) | Toronto, ON Hub · Remote | CA$125K - CA$167K | 2026-11-26 |
@@ -132,17 +139,17 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Zeitview** | [Principal Systems and Data Architect](https://jobseveryhour.com/job/principal-systems-and-data-architect-zeitview/) | Boston, Massachusetts, United States · Remote | $175K - $205K |  |
 | **Zeitview** | [Principal Systems and Data Architect](https://jobseveryhour.com/job/principal-systems-and-data-architect-zeitview-2/) | San Francisco, California, United States · Remote | $175K - $205K |  |
 | **GE HealthCare** | [Design Architect – Healthcare](https://jobseveryhour.com/job/design-architect-healthcare-ge-healthcare/) | MEX03-01-Mexico City-SAMARA; Remote; Mexico City | — | 2026-11-26 |
+| **PFH Technology** | [Data Architect](https://jobseveryhour.com/job/data-architect-pfh-technology/) | Ireland · Remote | — | 2026-11-26 |
 | **Klar Technologies SA de CV SFP** | [Senior Tech Lead – Engineering & Architecture](https://jobseveryhour.com/job/senior-tech-lead-engineering-architecture-klar-technologies-sa-de-cv-sfp/) | Mexico · Remote | — | 2026-11-26 |
 | **SAP Fioneer** | [SAP Basis Support Specialist](https://jobseveryhour.com/job/sap-basis-support-specialist-sap-fioneer/) | Bengaluru, Karnataka, India · Remote | — | 2026-11-26 |
 | **Weekday AI** | [SAP Concur Specialist](https://jobseveryhour.com/job/sap-concur-specialist-weekday-ai/) | India · Remote | $90 - $170 an hour | 2026-11-26 |
 | **Fortrea** | [Senior Statistical Programmer](https://jobseveryhour.com/job/senior-statistical-programmer-fortrea/) | Buenos Aires; Bogotà; Remote Argentina | — | 2026-11-26 |
 | **Forward Financing** | [Senior Software Engineer, Security](https://jobseveryhour.com/job/senior-software-engineer-security-forward-financing/) | Remote - Ontario, Canada | CA$150K - CA$170K | 2026-11-25 |
-| **Halter** | [Field Operations Team Lead](https://jobseveryhour.com/job/field-operations-team-lead-halter/) | Victoria · Remote | — | 2026-11-25 |
+| **Halter** | [Field Operations Team Lead](https://jobseveryhour.com/job/field-operations-team-lead-halter/) | Brisbane · Remote | — | 2026-11-25 |
 | **Forward Financing** | [Software Engineer, Security](https://jobseveryhour.com/job/software-engineer-security-forward-financing-2/) | Remote - Ontario, Canada | CA$110K - CA$130K | 2026-11-25 |
 | **Forward Financing** | [Software Engineer, Security](https://jobseveryhour.com/job/software-engineer-security-forward-financing/) | Remote - United States | $110K - $130K | 2026-11-25 |
 | **OpenSesame** | [Software Engineering Internship - Summer 2027](https://jobseveryhour.com/job/software-engineering-internship-summer-2027-opensesame/) | Remote | $25 an hour | 2026-11-25 |
 | **Forward Financing** | [Senior Software Engineer, Security](https://jobseveryhour.com/job/senior-software-engineer-security-forward-financing-2/) | Remote - United States | $150K - $170K | 2026-11-25 |
-| **RunPod** | [Software Engineer (Full-Stack) - Multiple Levels](https://jobseveryhour.com/job/software-engineer-full-stack-multiple-levels-runpod/) | Remote - USA | $130K - $200K | 2026-11-25 |
 | **ClickHouse** | [Sr. Software Engineer - Control Plane Platform](https://jobseveryhour.com/job/sr-software-engineer-control-plane-platform-clickhouse/) | United States · Remote | $142K - $250K | 2026-11-25 |
 | **Coinbase** | [Senior Software Engineer, Native Mobile](https://jobseveryhour.com/job/senior-software-engineer-native-mobile-coinbase-2/) | Remote - USA | $186K - $219K | 2026-11-25 |
 | **Coinbase** | [Staff Software Engineer, Native Mobile](https://jobseveryhour.com/job/staff-software-engineer-native-mobile-coinbase-2/) | Remote - USA | $218K - $256K | 2026-11-25 |
@@ -150,6 +157,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Lithic** | [Engineering Manager, Analytics](https://jobseveryhour.com/job/engineering-manager-analytics-lithic/) | Remote | $169K - $265K | 2026-11-25 |
 | **Datadog** | [Senior Developer Advocate, OpenTelemetry](https://jobseveryhour.com/job/senior-developer-advocate-opentelemetry-datadog/) | California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote | $172K - $215K | 2026-11-25 |
 | **SupplyHouse.com** | [Flutter Developer](https://jobseveryhour.com/job/flutter-developer-supplyhouse-com/) | Remote, Remote, India | $21K - $27K | 2026-11-25 |
+| **Reserv** | [People Ops Business Partner - Team Lead](https://jobseveryhour.com/job/people-ops-business-partner-team-lead-reserv/) | Remote (Atlanta, GA) | — | 2026-11-25 |
 | **Mozilla** | [Staff Marketing Data Scientist](https://jobseveryhour.com/job/staff-marketing-data-scientist-mozilla-2/) | Remote US | $139K - $218K | 2026-11-25 |
 | **Mozilla** | [Staff Marketing Data Scientist](https://jobseveryhour.com/job/staff-marketing-data-scientist-mozilla/) | Remote | — | 2026-11-25 |
 | **Scale Army** | [AI Software Engineer](https://jobseveryhour.com/job/ai-software-engineer-scale-army/) | Egypt · Remote | $2,900 - $3,500 a month | 2026-11-25 |
@@ -235,6 +243,11 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **NVIDIA** | [Senior Software Developer, AI Networking](https://jobseveryhour.com/job/senior-software-developer-ai-networking-nvidia-3/) | Poland, Remote; Czechia, Remote | — | 2026-11-25 |
 | **NVIDIA** | [Senior System Software Engineer - Dynamo-Triton Inference Server](https://jobseveryhour.com/job/senior-system-software-engineer-dynamo-triton-inference-serv-nvidia-2/) | US, CA, Santa Clara; US, CA, Remote; US, WA, Seattle | — | 2026-11-25 |
 | **NVIDIA** | [Senior DGX Cloud AI Infrastructure Software Engineer](https://jobseveryhour.com/job/senior-dgx-cloud-ai-infrastructure-software-engineer-nvidia/) | US, CA, Santa Clara; US, TX, Austin; US, OR, Remote | — | 2026-11-25 |
+| **OSC Global** | [Software Engineer III - ServiceNow Developer](https://jobseveryhour.com/job/software-engineer-iii-servicenow-developer-osc-global/) | United States · Remote | $87K - $145K | 2026-11-25 |
+| **OSC Global** | [Software Engineer III - Dev Sec Ops](https://jobseveryhour.com/job/software-engineer-iii-dev-sec-ops-osc-global/) | United States · Remote | $87K - $145K | 2026-11-25 |
+| **OSC Global** | [Software Engineer III - Data Engineer](https://jobseveryhour.com/job/software-engineer-iii-data-engineer-osc-global/) | United States · Remote | $87K - $145K | 2026-11-25 |
+| **OSC Global** | [Software Engineer V – DevSecOps](https://jobseveryhour.com/job/software-engineer-v-devsecops-osc-global/) | United States · Remote | $170K - $256K | 2026-11-25 |
+| **OSC Global** | [Software Engineer IV – DevSecOps](https://jobseveryhour.com/job/software-engineer-iv-devsecops-osc-global/) | United States · Remote | $109K - $169K | 2026-11-25 |
 | **NVIDIA** | [Senior Compiler Engineer - Backend GPU](https://jobseveryhour.com/job/senior-compiler-engineer-backend-gpu-nvidia/) | US, CA, Santa Clara; US, TX, Austin; US, TX, Remote | — | 2026-11-25 |
 | **Hitachi** | [Full Stack Developer (Data Center Assessment & Analytics)](https://jobseveryhour.com/job/full-stack-developer-data-center-assessment-analytics-hitachi/) | Lisbon, Lisbon, Portugal · Remote | — | 2026-11-25 |
 | **Petco** | [Amazon Connect Full Stack Developer](https://jobseveryhour.com/job/amazon-connect-full-stack-developer-petco/) | Remote - Mexico | — | 2026-11-25 |
@@ -262,6 +275,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Dev.Pro** | [Payments Integration Specialist - OP02346-00](https://jobseveryhour.com/job/payments-integration-specialist-op02346-00-dev-pro/) | São Paulo, São Paulo, Brazil · Remote | — | 2026-11-25 |
 | **Capgemini** | [FBS Security Automation Engineer (Remote)](https://jobseveryhour.com/job/fbs-security-automation-engineer-remote-capgemini/) | Mexico · Remote | — | 2026-11-25 |
 | **GDIT** | [Integration Developer Senior](https://jobseveryhour.com/job/integration-developer-senior-gdit/) | Any Location / Remote | $147K - $199K | 2026-11-25 |
+| **Origami Risk** | [AI Enablement Architect - Product AI Engineering](https://jobseveryhour.com/job/ai-enablement-architect-product-ai-engineering-origami-risk/) | Remote, US | $140K - $175K | 2026-11-25 |
 | **Leap Brands** | [Solution Architect - Retail](https://jobseveryhour.com/job/solution-architect-retail-leap-brands/) | Remote | — |  |
 | **Jabil** | [Backup & Storage Product Architect](https://jobseveryhour.com/job/backup-storage-product-architect-jabil-2/) | Penang; Remote - Malaysia | — | 2026-11-25 |
 | **Jabil** | [Wintel and Linux Product Architect](https://jobseveryhour.com/job/wintel-and-linux-product-architect-jabil-2/) | Penang; Remote - Malaysia | — | 2026-11-25 |
@@ -296,20 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **NVIDIA** | [Senior Solutions Architect, Retail](https://jobseveryhour.com/job/senior-solutions-architect-retail-nvidia/) | US, CA, Remote | — | 2026-11-25 |
 | **NVIDIA** | [Principal Deep Learning Communication Architect](https://jobseveryhour.com/job/principal-deep-learning-communication-architect-nvidia/) | US, CA, Santa Clara; US, TX, Austin; US, Remote | — | 2026-11-25 |
 | **NVIDIA** | [Senior Architect](https://jobseveryhour.com/job/senior-architect-nvidia/) | US, CA, Remote; US, MA, Remote | — | 2026-11-25 |
-| **NVIDIA** | [Senior Solutions Architect, AI Compute – NPN](https://jobseveryhour.com/job/senior-solutions-architect-ai-compute-npn-nvidia/) | US, CA, Remote; US, GA, Remote; US, DC, Remote | — | 2026-11-25 |
-| **NVIDIA** | [Senior Solutions Architect, Data Center Buildouts – NPN](https://jobseveryhour.com/job/senior-solutions-architect-data-center-buildouts-npn-nvidia/) | US, CA, Remote; US, GA, Remote; US, DC, Remote | — | 2026-11-25 |
-| **NVIDIA** | [Senior Product Architect, Storage](https://jobseveryhour.com/job/senior-product-architect-storage-nvidia/) | US, CA, Santa Clara; US, Remote | — | 2026-11-25 |
-| **NVIDIA** | [Lead Safety Architect - Autonomous Vehicles](https://jobseveryhour.com/job/lead-safety-architect-autonomous-vehicles-nvidia/) | US, CA, Santa Clara; US, DC, Remote; US, NC, Remote | — | 2026-11-25 |
-| **NVIDIA** | [Senior GPU Functional Modeling Architect](https://jobseveryhour.com/job/senior-gpu-functional-modeling-architect-nvidia/) | US, CA, Santa Clara; US, CA, Remote | — | 2026-11-25 |
-| **NVIDIA** | [Senior Solutions Architect - AI Infrastructure](https://jobseveryhour.com/job/senior-solutions-architect-ai-infrastructure-nvidia-3/) | US, CA, Santa Clara; US, CA, Remote; US, NY, Remote | — | 2026-11-25 |
-| **NVIDIA** | [Senior Solutions Architect - AI Infrastructure](https://jobseveryhour.com/job/senior-solutions-architect-ai-infrastructure-nvidia-4/) | US, CA, Santa Clara; US, CA, Remote; US, NY, Remote | — | 2026-11-25 |
-| **NVIDIA** | [Senior Solutions Architect, Ethernet Networking](https://jobseveryhour.com/job/senior-solutions-architect-ethernet-networking-nvidia/) | US, CA, Santa Clara; US, Remote | — | 2026-11-25 |
-| **NVIDIA** | [Senior Software Architect, AI Systems and Networking](https://jobseveryhour.com/job/senior-software-architect-ai-systems-and-networking-nvidia/) | US, CA, Santa Clara; US, TX, Austin; US, CA, Remote | — | 2026-11-25 |
-| **Leidos** | [Principal Cloud Network Engineer](https://jobseveryhour.com/job/principal-cloud-network-engineer-leidos/) | 6314 Remote/Teleworker US; Odenton, MD | $131K - $237K | 2026-11-25 |
-| **Northrop Grumman** | [Sr. Staff Chief Engineer - 6](https://jobseveryhour.com/job/sr-staff-chief-engineer-6-northrop-grumman/) | United States-Utah-Corinne; United States-Remote | $171K - $256K | 2026-11-25 |
-| **NVIDIA** | [Distinguished Engineer, Scaled Out Inferencing](https://jobseveryhour.com/job/distinguished-engineer-scaled-out-inferencing-nvidia/) | US, CA, Santa Clara; US, CA, Remote | — | 2026-11-25 |
-| **Cerence AI** | [Principal/Senior AI Engineer - Audio AI: Audio Intelligence for Robotics and Automation](https://jobseveryhour.com/job/principal-senior-ai-engineer-audio-ai-audio-intelligence-for-cerence-ai/) | Remote - USA | — | 2026-11-25 |
-| **NVIDIA** | [Principal Perception Engineer, Obstacle Foundation Models - Autonomous Vehicles](https://jobseveryhour.com/job/principal-perception-engineer-obstacle-foundation-models-aut-nvidia/) | US, CA, Santa Clara; US, CA, Remote; US, Remote | — | 2026-11-25 |
 
 ## More
 
