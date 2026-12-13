@@ -10,9 +10,17 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **WorkMotion** | [Software Engineer, Full-stack (React / TypeScript + Java)](https://jobseveryhour.com/job/software-engineer-full-stack-react-typescript-java-workmotion/) | Egypt · Remote | €55K | 2026-12-13 |
+| **WorkMotion** | [Business Development Team Lead](https://jobseveryhour.com/job/business-development-team-lead-workmotion/) | Ireland · Remote | €65K | 2026-12-13 |
+| **WorkMotion** | [Business Development Team Lead](https://jobseveryhour.com/job/business-development-team-lead-workmotion-2/) | Austria · Remote | €65K | 2026-12-13 |
+| **WorkMotion** | [Engineering Manager, Enterprise Delivery](https://jobseveryhour.com/job/engineering-manager-enterprise-delivery-workmotion/) | Portugal · Remote | €75K | 2026-12-13 |
+| **Modular** | [Senior Staff Manager, Driver Engineer](https://jobseveryhour.com/job/senior-staff-manager-driver-engineer-modular/) | Remote | $216K - $314K | 2026-12-12 |
 | **Twilio** | [Software Engineer (L2)](https://jobseveryhour.com/job/software-engineer-l2-twilio-5/) | Remote - US | $120K - $135K | 2026-12-12 |
+| **Delinea** | [Staff Software Development Engineer](https://jobseveryhour.com/job/staff-software-development-engineer-delinea/) | U.S. Remote | $158K - $178K | 2026-12-12 |
 | **Ping Identity** | [Staff Software Quality Engineer](https://jobseveryhour.com/job/staff-software-quality-engineer-ping-identity/) | Remote, CA | — | 2026-12-11 |
 | **Sembi** | [Lead Software Engineer - TestRail](https://jobseveryhour.com/job/lead-software-engineer-testrail-sembi/) | Remote | — |  |
+| **High 5 Games** | [Game Developer – HTML5 Slot Games Built with AI](https://jobseveryhour.com/job/game-developer-html5-slot-games-built-with-ai-high-5-games/) | Colombia · Remote | — | 2026-12-12 |
+| **High 5 Games** | [Senior Slot Game Designer – Slot Math & Mechanics](https://jobseveryhour.com/job/senior-slot-game-designer-slot-math-mechanics-high-5-games/) | Bulgaria · Remote | — | 2026-12-12 |
 | **High 5 Games** | [QA Engineer – Slot Game Content & Delivery](https://jobseveryhour.com/job/qa-engineer-slot-game-content-delivery-high-5-games/) | Bogota, Colombia · Remote | — | 2026-12-12 |
 | **Srijan Technologies PVT** | [SFMC Architect](https://jobseveryhour.com/job/sfmc-architect-srijan-technologies-pvt/) | Gurugram, Haryana, India · Remote | — |  |
 | **NiyamIT** | [Oracle Spatial Database Architect](https://jobseveryhour.com/job/oracle-spatial-database-architect-niyamit/) | Fairfax, Virginia, United States · Remote | — | 2026-12-12 |
@@ -139,7 +147,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Helpware** | [Middle QA Engineer (API, Automation & LLM Quality)](https://jobseveryhour.com/job/middle-qa-engineer-api-automation-llm-quality-helpware/) | Ukraine · Remote | — | 2026-12-11 |
 | **Helpware** | [AI Lead Developer / Tech Lead /Architect](https://jobseveryhour.com/job/ai-lead-developer-tech-lead-architect-helpware/) | Ukraine; Poland; Romania · Remote | — | 2026-12-11 |
 | **MOCA Systems** | [Principal DevOps Engineer](https://jobseveryhour.com/job/principal-devops-engineer-moca-systems/) | Remote | $145K - $170K | 2026-12-11 |
-| **WorkMotion** | [Engineering Manager](https://jobseveryhour.com/job/engineering-manager-workmotion/) | Spain · Remote | €60K - €100K | 2026-12-11 |
 | **BridgePhase** | [Kubernetes Platform Engineer](https://jobseveryhour.com/job/kubernetes-platform-engineer-bridgephase/) | Remote | — | 2026-12-11 |
 | **FoodChain ID** | [Agricultural Market Data Specialist - Crop Protection (Full Remote, Galicia, Spain)](https://jobseveryhour.com/job/agricultural-market-data-specialist-crop-protection-full-rem-foodchain-id/) | Remote | €28K - €32K | 2026-12-11 |
 | **Risepoint** | [Director, Enterprise Architecture](https://jobseveryhour.com/job/director-enterprise-architecture-risepoint/) | US - Remote | — | 2026-12-11 |
@@ -303,13 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Bjakcareer** | [Lead Engineer - AI-Native Email App](https://jobseveryhour.com/job/lead-engineer-ai-native-email-app-bjakcareer-22/) | United States · Remote | — | 2026-12-10 |
 | **Bjakcareer** | [Staff Software Engineer](https://jobseveryhour.com/job/staff-software-engineer-bjakcareer-4/) | China · Remote | — | 2026-12-10 |
 | **Bjakcareer** | [Staff Software Engineer](https://jobseveryhour.com/job/staff-software-engineer-bjakcareer-17/) | Thailand · Remote | — | 2026-12-10 |
-| **Bjakcareer** | [Lead Engineer - Wealth Management App](https://jobseveryhour.com/job/lead-engineer-wealth-management-app-bjakcareer-12/) | Indonesia · Remote | — | 2026-12-10 |
-| **Bjakcareer** | [Engineering Manager - AI Payments App](https://jobseveryhour.com/job/engineering-manager-ai-payments-app-bjakcareer-3/) | Singapore · Remote | — | 2026-12-10 |
-| **Bjakcareer** | [Lead Engineer - Travel FX App](https://jobseveryhour.com/job/lead-engineer-travel-fx-app-bjakcareer-12/) | Indonesia · Remote | — | 2026-12-10 |
-| **Bjakcareer** | [Lead Engineer (Thailand)](https://jobseveryhour.com/job/lead-engineer-thailand-bjakcareer-2/) | Thailand · Remote | — | 2026-12-10 |
-| **Bjakcareer** | [Lead Software Engineer](https://jobseveryhour.com/job/lead-software-engineer-bjakcareer-15/) | Philippines · Remote | — | 2026-12-10 |
-| **Bjakcareer** | [Engineering Manager - AI Payments App](https://jobseveryhour.com/job/engineering-manager-ai-payments-app-bjakcareer-4/) | China · Remote | — | 2026-12-10 |
-| **Bjakcareer** | [Engineering Manager - Travel FX App](https://jobseveryhour.com/job/engineering-manager-travel-fx-app-bjakcareer-24/) | Seoul, Korea · Remote | — | 2026-12-10 |
 
 ## More
 
