@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now: backend, frontend, full stack, mobile and platform roles. Check each job for the countries or time zones it accepts.
 
-**10,199 open right now · updated 2026-12-18.** The list below shows the 300 newest. Jobs come from
+**10,178 open right now · updated 2026-12-19.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,9 +10,40 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Zapier** | [Sr. Backend Engineer](https://jobseveryhour.com/job/sr-backend-engineer-zapier/) | India · Remote | — | 2026-12-18 |
+| **Shield AI** | [Sr. Staff Software Engineer - Legal Technology](https://jobseveryhour.com/job/sr-staff-software-engineer-legal-technology-shield-ai/) | Remote | $195K - $292K | 2026-12-18 |
+| **Affirm** | [Senior Software Engineer, Backend (Code Standards)](https://jobseveryhour.com/job/senior-software-engineer-backend-code-standards-affirm-2/) | Remote Canada | CA$153K - CA$213K | 2026-12-18 |
+| **Affirm** | [Senior Software Engineer, Backend (Code Standards)](https://jobseveryhour.com/job/senior-software-engineer-backend-code-standards-affirm/) | Remote US | $195K - $255K | 2026-12-18 |
+| **Muon Space** | [Mission Architect](https://jobseveryhour.com/job/mission-architect-muon-space/) | Remote | $159K - $223K | 2026-12-18 |
+| **Twilio** | [Software Engineer (L2) Supernetwork](https://jobseveryhour.com/job/software-engineer-l2-supernetwork-twilio-3/) | Remote - Estonia | €48K - €60K | 2026-12-18 |
+| **EvolutionIQ** | [Principal Software Engineer (CCC Core Casualty)](https://jobseveryhour.com/job/principal-software-engineer-ccc-core-casualty-evolutioniq/) | Chicago or Remote | — | 2026-12-18 |
+| **Thumbtack** | [Senior Software Engineer, Design Systems](https://jobseveryhour.com/job/senior-software-engineer-design-systems-thumbtack-4/) | Remote, Ontario | CA$180K - CA$233K | 2026-12-18 |
+| **Thumbtack** | [Senior Software Engineer, Design Systems](https://jobseveryhour.com/job/senior-software-engineer-design-systems-thumbtack-3/) | Remote, United States | $211K - $273K | 2026-12-18 |
+| **ScribdInc** | [Staff Design Engineer](https://jobseveryhour.com/job/staff-design-engineer-scribdinc/) | Remote | $148K | 2026-12-18 |
+| **Virta Health** | [Senior ML Platform Engineer](https://jobseveryhour.com/job/senior-ml-platform-engineer-virta-health/) | Remote | $162K - $232K | 2026-12-18 |
+| **Infinisource Consulting Solutions** | [Cyber Security Architect (Air Force experience a plus)](https://jobseveryhour.com/job/cyber-security-architect-air-force-experience-a-plus-infinisource-consulting-solutions/) | Fairfax, VA, USA · Remote | — | 2026-12-18 |
+| **Amplitude** | [Partner Strategy Architect](https://jobseveryhour.com/job/partner-solutions-architect-aws-amplitude/) | Remote-NAMER | $174K - $291K | 2026-12-18 |
+| **GitLab** | [Solutions Architect - ESP](https://jobseveryhour.com/job/solutions-architect-esp-gitlab/) | Remote, Spain | — | 2026-12-18 |
+| **Affirm** | [Senior Software Engineer, Backend (PBA - Core)](https://jobseveryhour.com/job/senior-software-engineer-backend-pba-core-affirm-2/) | Remote Canada | CA$153K - CA$213K | 2026-12-18 |
+| **Affirm** | [Senior Software Engineer, Backend (PBA - Core)](https://jobseveryhour.com/job/senior-software-engineer-backend-pba-core-affirm/) | Remote US | $195K - $255K | 2026-12-18 |
+| **Ncontracts** | [Software Developer - L5](https://jobseveryhour.com/job/software-developer-l5-ncontracts-3/) | Remote | $170K - $200K | 2026-12-18 |
+| **Ncontracts** | [Software Developer - L5](https://jobseveryhour.com/job/software-developer-l5-ncontracts-2/) | Remote | $170K - $200K | 2026-12-18 |
+| **Perplexity** | [Member of Technical Staff (Detection & Response Engineer)](https://jobseveryhour.com/job/member-of-technical-staff-detection-response-engineer-perplexity/) | Remote (United States) | $220K - $405K | 2026-12-18 |
+| **Kraken** | [Engineering Manager - Frontend - Pro](https://jobseveryhour.com/job/engineering-manager-frontend-pro-kraken/) | Poland · Remote | — | 2026-12-18 |
+| **Talkspace** | [Senior Software Engineer](https://jobseveryhour.com/job/senior-software-engineer-talkspace-2/) | New York, NY (Remote) | $146K - $180K | 2026-12-18 |
+| **ElevenLabs** | [Full-Stack Engineer (Backend Leaning) - Payments Engineering](https://jobseveryhour.com/job/full-stack-engineer-backend-leaning-payments-engineering-elevenlabs/) | Remote | — | 2026-12-18 |
+| **ElevenLabs** | [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://jobseveryhour.com/job/full-stack-engineer-backend-leaning-platform-engineering-elevenlabs/) | Remote | — | 2026-12-18 |
+| **GitLab** | [Staff Backend Engineer (Python), AI Platform: Evaluations](https://jobseveryhour.com/job/staff-backend-engineer-python-ai-platform-evaluations-gitlab/) | Remote, Canada; Remote, United States | $153K - $259K | 2026-12-18 |
+| **Chrono24** | [(Senior) Java Developer (m/f/d)](https://jobseveryhour.com/job/senior-java-developer-m-f-d-chrono24/) | Remote; Berlin; Karlsruhe | — | 2026-12-18 |
 | **GitLab** | [Intermediate Backend Engineer (Python), AI Platform: Evaluations](https://jobseveryhour.com/job/intermediate-backend-engineer-python-ai-platform-evaluations-gitlab/) | Remote, Canada; Remote, United States | $115K - $194K | 2026-12-18 |
 | **Datavant** | [Senior Account Manager, Team Lead, Life Sciences](https://jobseveryhour.com/job/senior-account-manager-team-lead-life-sciences-datavant/) | Remote - United States | $147K - $180K | 2026-12-18 |
 | **Aker Systems** | [Lead Full Stack Engineer](https://jobseveryhour.com/job/lead-full-stack-engineer-aker-systems/) | Remote/Home Based, UK | — | 2026-12-18 |
+| **Tether** | [Developer Relations Manager - WDK](https://jobseveryhour.com/job/developer-relations-manager-wdk-tether/) | Remote job | — | 2026-12-18 |
+| **Tether** | [Developer Relations Manager - WDK](https://jobseveryhour.com/job/developer-relations-manager-wdk-tether-2/) | Remote job | — | 2026-12-18 |
+| **Tether** | [Developer Relations Manager - WDK](https://jobseveryhour.com/job/developer-relations-manager-wdk-tether-3/) | Remote job | — | 2026-12-18 |
+| **Tether** | [Developer Relations Manager - WDK](https://jobseveryhour.com/job/developer-relations-manager-wdk-tether-4/) | Remote job | — | 2026-12-18 |
+| **Tether** | [Developer Relations Manager - WDK](https://jobseveryhour.com/job/developer-relations-manager-wdk-tether-5/) | Remote job | — | 2026-12-18 |
+| **Tether** | [Developer Relations Manager - WDK](https://jobseveryhour.com/job/developer-relations-manager-wdk-tether-6/) | Remote job | — | 2026-12-18 |
 | **Custom Health** | [Senior Software Engineer - Full Stack development (Located in British Columbia)](https://jobseveryhour.com/job/senior-software-engineer-full-stack-development-located-in-b-custom-health/) | Kelowna, BC, CAN · Remote | — | 2026-12-17 |
 | **Cohere** | [Software Engineer, Product Infrastructure — Performance and Scalability](https://jobseveryhour.com/job/forward-deployed-engineer-product-infra-performance-cohere/) | Canada · Remote | CA$280K - CA$415K | 2026-12-18 |
 | **Cohere** | [Software Engineer, Product Infrastructure — Reliability & Observability](https://jobseveryhour.com/job/forward-deployed-engineer-product-infra-reliability-cohere/) | Toronto · Remote | CA$280K - CA$415K | 2026-12-18 |
@@ -22,10 +53,14 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Vanta** | [Founding Mid Market Account Executive, Canada](https://jobseveryhour.com/job/founding-mid-market-account-executive-canada-vanta/) | Remote - Canada | CA$286K - CA$336K | 2026-12-18 |
 | **Intetics** | [Frontend Developer (Data Visualisation) (English and French)](https://jobseveryhour.com/job/frontend-developer-data-visualisation-english-and-french-intetics/) | Côte d'Ivoire · Remote | — | 2026-12-18 |
 | **Remotely** | [Full Stack Developer](https://jobseveryhour.com/job/full-stack-developer-remotely/) | Philippines · Remote | — | 2026-12-18 |
+| **Torch Technologies** | [Full Stack Developer](https://jobseveryhour.com/job/full-stack-developer-torch-technologies/) | Buckley SFB, CO; Remote - Colorado | — | 2026-12-18 |
+| **Torch Technologies** | [Full Stack Developer](https://jobseveryhour.com/job/full-stack-developer-torch-technologies-2/) | Colorado - Remote | — | 2026-12-18 |
 | **AppQuantum** | [AI-driven Game Designer](https://jobseveryhour.com/job/ai-driven-game-designer-appquantum/) | Limassol, Agios Athanasios · Remote | — |  |
+| **VetsEZ** | [Test Automation Engineer (Remote Opportunity)](https://jobseveryhour.com/job/test-automation-engineer-remote-opportunity-vetsez/) | Miami, Florida, United States · Remote | — | 2026-12-18 |
 | **Intetics** | [BI Architect / Analytics Solution Architect](https://jobseveryhour.com/job/bi-architect-analytics-solution-architect-intetics/) | Luxembourg · Remote | — | 2026-12-18 |
 | **Intetics** | [Data Architect (English and French)](https://jobseveryhour.com/job/data-architect-english-and-french-intetics/) | Cameroon · Remote | — | 2026-12-18 |
 | **Intetics** | [ML Engineer / AI Architect (English and French)](https://jobseveryhour.com/job/ml-engineer-ai-architect-english-and-french-intetics/) | Mauritius · Remote | — | 2026-12-18 |
+| **NiyamIT** | [Senior Geospatial Technical Architect](https://jobseveryhour.com/job/senior-geospatial-technical-architect-niyamit/) | Fairfax, Virginia, United States · Remote | — | 2026-12-18 |
 | **Intetics** | [1263, Go Engineer](https://jobseveryhour.com/job/1263-go-engineer-intetics/) | Denmark · Remote | — | 2026-12-18 |
 | **Intetics** | [1262, Node.js Engineer](https://jobseveryhour.com/job/1262-node-js-engineer-intetics/) | Belarus · Remote | — | 2026-12-18 |
 | **Ascendis Pharma** | [Senior Manager, Statistical Programming - Job ID: 2068R](https://jobseveryhour.com/job/senior-manager-statistical-programming-job-id-2068r-ascendis-pharma/) | United States · Remote | — | 2026-12-18 |
@@ -63,10 +98,12 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **GitLab** | [Engineering Manager, GitLab Ecosystem](https://jobseveryhour.com/job/engineering-manager-architecture-engineering-gitlab/) | Remote, United Kingdom | — | 2026-12-17 |
 | **ClickHouse** | [Engineering Manager - ClickPipes Platform](https://jobseveryhour.com/job/engineering-manager-clickhouse/) | The Netherlands · Remote | — | 2026-12-17 |
 | **Nava PBC** | [Senior Software Engineer (Test Automation)](https://jobseveryhour.com/job/senior-software-engineer-test-automation-nava-pbc/) | Remote | $136K - $153K | 2026-12-17 |
+| **Zaden Technologies** | [Firmware and Software Analysis Engineer](https://jobseveryhour.com/job/firmware-and-software-analysis-engineer-zaden-technologies/) | Remote (U.S.) | $95K - $130K | 2026-12-17 |
 | **Wellhub** | [Senior Backend Software Engineer, GPS](https://jobseveryhour.com/job/senior-backend-software-engineer-gps-wellhub/) | Brazil (Remote) | — | 2026-12-17 |
-| **Allwyn Corp** | [Data Analytics Technical Lead](https://jobseveryhour.com/job/data-analytics-technical-lead-allwyn-corp/) | Allwyn US - Remote | — | 2026-12-17 |
 | **Pragmatike** | [GPU Server Hardware Validation Engineer](https://jobseveryhour.com/job/gpu-server-hardware-validation-engineer-pragmatike-4/) | Romania · Remote | — | 2026-12-17 |
 | **Pragmatike** | [GPU Server Hardware Validation Engineer](https://jobseveryhour.com/job/gpu-server-hardware-validation-engineer-pragmatike-3/) | Singapore · Remote | — | 2026-12-17 |
+| **Zaden Technologies** | [Autonomy Software Engineer](https://jobseveryhour.com/job/autonomy-software-engineer-zaden-technologies/) | Remote (U.S.) | $112K - $150K | 2026-12-17 |
+| **Zaden Technologies** | [Linux Kernel Hardening Engineer](https://jobseveryhour.com/job/linux-kernel-hardening-engineer-zaden-technologies/) | Remote (U.S.) | $112K - $150K | 2026-12-17 |
 | **Forbes Advisor** | [Data Engineering Manager](https://jobseveryhour.com/job/data-engineering-manager-forbes-advisor-2/) | Remote (India) | — | 2026-12-17 |
 | **GuidePoint Security** | [Security Architect - DevSecOps and Exposure Management - Northeast region](https://jobseveryhour.com/job/security-architect-devsecops-and-exposure-management-northea-guidepoint-security/) | Remote | — | 2026-12-17 |
 | **GitLab** | [Senior Backend Engineer (Python), AI Platform: AI Model Services](https://jobseveryhour.com/job/senior-backend-engineer-python-ai-platform-ai-model-services-gitlab/) | Remote, Poland; Remote, United Kingdom | — | 2026-12-17 |
@@ -83,16 +120,14 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Oddball** | [Front End Accessibility Engineer](https://jobseveryhour.com/job/front-end-accessibility-engineer-oddball/) | Remote | $100K - $125K | 2026-12-16 |
 | **GC AI** | [Member of Technical Staff, Data Platform](https://jobseveryhour.com/job/member-of-technical-staff-data-platform-gc-ai/) | Remote - United States | — | 2026-12-17 |
 | **Jellyfish** | [Senior Platform Engineer](https://jobseveryhour.com/job/senior-platform-engineer-jellyfish/) | Remote - US | $165K - $235K | 2026-12-17 |
-| **Mercury** | [Senior Engineering Manager - Reliability](https://jobseveryhour.com/job/senior-engineering-manager-reliability-mercury/) | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | CA$226K - CA$282K | 2026-12-16 |
 | **Fivetran** | [Developer Experience Program Manager](https://jobseveryhour.com/job/developer-experience-program-manager-fivetran/) | Remote, Any, United States, AMER | — | 2026-12-16 |
 | **WorkMotion** | [Software Engineer, Full-stack (React / TypeScript + Java)](https://jobseveryhour.com/job/software-engineer-full-stack-react-typescript-java-workmotion/) | Egypt · Remote | €55K | 2026-12-17 |
 | **Civica** | [Senior Software Engineer (Frontend)](https://jobseveryhour.com/job/senior-software-engineer-frontend-civica/) | United Kingdom · Remote | £25K | 2026-12-17 |
 | **FoodChain ID** | [R - Software Engineering Manager](https://jobseveryhour.com/job/r-software-engineering-manager-foodchain-id/) | Remote | — | 2026-12-17 |
 | **Lawelawe Defense** | [Software Engineer - Associate](https://jobseveryhour.com/job/software-engineer-associate-lawelawe-defense/) | Remote | — | 2026-12-17 |
 | **Codeminders** | [Frontend Software Engineer (React/GraphQL/AI Tools) — Mexico & South America](https://jobseveryhour.com/job/frontend-software-engineer-react-graphql-ai-tools-mexico-sou-codeminders/) | Mexico · Remote | — | 2026-12-17 |
-| **Dev.Pro** | [Intermediate Software Engineer (Node.js) - OP02370](https://jobseveryhour.com/job/intermediate-software-engineer-node-js-op02370-dev-pro/) | Bogotá, Bogota, Colombia · Remote | — | 2026-12-17 |
-| **Dev.Pro** | [Intermediate Software Engineer (Node.js) - OP02370-00](https://jobseveryhour.com/job/intermediate-software-engineer-node-js-op02370-00-dev-pro/) | Sofia, Sofia City Province, Bulgaria · Remote | — | 2026-12-17 |
 | **Terra Mobility** | [Senior Software Engineer – Integrations & Cloud](https://jobseveryhour.com/job/senior-software-engineer-integrations-cloud-terra-mobility/) | Remote | — | 2026-12-17 |
+| **Concord** | [Senior Software Engineer - Python](https://jobseveryhour.com/job/senior-software-engineer-python-concord/) | Remote | — | 2026-12-17 |
 | **Intetics** | [1261, Node.js Backend Developer (Fintech / Auto Lending)](https://jobseveryhour.com/job/1261-node-js-backend-developer-fintech-auto-lending-intetics/) | Uzbekistan · Remote | — | 2026-12-17 |
 | **Metal Toad** | [Full-stack Developer [Talents Bench]](https://jobseveryhour.com/job/full-stack-developer-talents-bench-metal-toad-2/) | São Paulo, SP, Brazil · Remote | — | 2026-12-17 |
 | **Intetics** | [1260, Senior Python Full-Stack Developer (ERPNext / Frappe)](https://jobseveryhour.com/job/1260-senior-python-full-stack-developer-erpnext-frappe-intetics/) | Uzbekistan · Remote | — | 2026-12-17 |
@@ -102,6 +137,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **WorkMotion** | [Engineering Manager, Enterprise Delivery](https://jobseveryhour.com/job/engineering-manager-enterprise-delivery-workmotion/) | Portugal · Remote | €75K | 2026-12-17 |
 | **HeroDevs** | [Open Source Community Lead & Developer Advocate](https://jobseveryhour.com/job/open-source-community-lead-developer-advocate-herodevs/) | Remote | — | 2026-12-17 |
 | **VivSoft Technologies** | [SAP S/4HANA Technical Data and Integration SME](https://jobseveryhour.com/job/sap-s-4hana-technical-data-and-integration-sme-vivsoft-technologies/) | Remote | — | 2026-12-17 |
+| **Abstra** | [PMO Analyst – SAP Ecosystem Deployment](https://jobseveryhour.com/job/pmo-analyst-sap-ecosystem-deployment-abstra/) | Brazil · Remote | — | 2026-12-17 |
 | **Anika Systems** | [Sr. API Engineer](https://jobseveryhour.com/job/sr-api-engineer-anika-systems-2/) | Remote | — | 2026-12-17 |
 | **Coinbase** | [Staff Software Engineer, Native Mobile (iOS/Android)](https://jobseveryhour.com/job/staff-software-engineer-native-mobile-ios-android-coinbase/) | Remote - USA | $218K - $256K | 2026-12-16 |
 | **Amae Health** | [Staff Software Engineer - Applications](https://jobseveryhour.com/job/staff-software-engineer-applications-amae-health/) | Remote and/or San Francisco, CA | $185K - $210K | 2026-12-16 |
@@ -109,16 +145,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **MeridianLink** | [Staff Software Engineer - Core Lending Platform](https://jobseveryhour.com/job/staff-software-engineer-core-lending-platform-meridianlink/) | US Remote | $126K - $197K | 2026-12-16 |
 | **Yobi** | [Software Engineer - Platform (Lead)](https://jobseveryhour.com/job/software-engineer-platform-lead-yobi/) | Remote (US + Canada Only) | — | 2026-12-16 |
 | **Twilio** | [Sr Architect, Machine Learning – Identity, Fraud & Risk](https://jobseveryhour.com/job/sr-architect-machine-learning-identity-fraud-risk-twilio/) | Remote - US | $282K - $353K | 2026-12-16 |
-| **Grafana Labs** | [Staff Machine Learning Engineer - AI Models, Grafana AI/ML, UK, Remote](https://jobseveryhour.com/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-uk-r-grafana-labs/) | United Kingdom (Remote) | £107K - £134K | 2026-12-16 |
-| **Grafana Labs** | [Staff Machine Learning Engineer - AI Models, Grafana AI/ML, Spain, Remote](https://jobseveryhour.com/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-spai-grafana-labs/) | Spain (Remote) | €97K - €121K | 2026-12-16 |
-| **Grafana Labs** | [Staff Machine Learning Engineer - AI Models, Grafana AI/ML, Ireland, Remote](https://jobseveryhour.com/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-irel-grafana-labs/) | Republic of Ireland (Remote) | €121K - €151K | 2026-12-16 |
-| **Grafana Labs** | [Staff Machine Learning Engineer - AI Models, Grafana AI/ML, Germany, Remote](https://jobseveryhour.com/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-germ-grafana-labs/) | Germany (Remote) | €113K - €141K | 2026-12-16 |
-| **Grafana Labs** | [Staff Machine Learning Engineer - AI Models, Grafana AI/ML, Sweden, Remote](https://jobseveryhour.com/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-swed-grafana-labs/) | Sweden (Remote) | — | 2026-12-16 |
 | **Virtasant** | [Senior Software Engineer – ML Distributed Training Platform](https://jobseveryhour.com/job/senior-software-engineer-ml-distributed-training-platform-virtasant/) | Austin, United States · Remote | — | 2026-12-16 |
-| **Grafana Labs** | [Staff Machine Learning Engineer - AI Models, Grafana AI/ML, Canada, Remote](https://jobseveryhour.com/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-cana-grafana-labs/) | Canada (Remote) | CA$193K - CA$231K | 2026-12-16 |
-| **Grafana Labs** | [Staff Machine Learning Engineer - AI Models, Grafana AI/ML, USA, Remote](https://jobseveryhour.com/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-usa-grafana-labs/) | United States (Remote) | $189K - $237K | 2026-12-16 |
-| **Grafana Labs** | [Senior Engineering Manager, Grafana AI, Canada, Remote](https://jobseveryhour.com/job/senior-engineering-manager-grafana-ai-canada-remote-grafana-labs/) | Canada (Remote) | CA$219K - CA$263K | 2026-12-16 |
-| **Grafana Labs** | [Senior Engineering Manager, Grafana AI, USA, Remote](https://jobseveryhour.com/job/senior-engineering-manager-grafana-ai-usa-remote-grafana-labs/) | United States (Remote) | $215K - $258K | 2026-12-16 |
 | **Sparksoft Corporation** | [SDET](https://jobseveryhour.com/job/sdet-sparksoft-corporation-2/) | Remote/Hybrid if local to Maryland | — | 2026-12-16 |
 | **ServiceTrade** | [Senior Software Engineer, AI](https://jobseveryhour.com/job/senior-software-engineer-ai-servicetrade/) | Remote | — | 2026-12-16 |
 | **C5MI Insight** | [Senior SAP Security Administrator](https://jobseveryhour.com/job/senior-sap-security-administrator-c5mi-insight/) | Remote - United States | $110K - $140K | 2026-12-16 |
@@ -136,12 +163,12 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Nava PBC** | [Senior Software Engineer (Salesforce)](https://jobseveryhour.com/job/senior-software-engineer-salesforce-nava-pbc/) | Remote | $136K - $153K | 2026-12-16 |
 | **Nava PBC** | [Engineering Manager (Data) & Databricks Subject Matter Expert (SME)](https://jobseveryhour.com/job/engineering-manager-data-databricks-subject-matter-expert-sm-nava-pbc/) | Remote | $136K - $153K | 2026-12-16 |
 | **Hudu** | [QA Analyst](https://jobseveryhour.com/job/qa-analyst-hudu/) | United States · Remote | $70K - $100K | 2026-12-16 |
-| **GitLab** | [Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff)](https://jobseveryhour.com/job/site-reliability-engineer-infrastructure-platforms-intermedi-gitlab-2/) | Remote, Poland | — | 2026-12-16 |
 | **Matia** | [Senior Software Engineer - US Remote](https://jobseveryhour.com/job/senior-software-engineer-us-remote-matia/) | Remote (USA), Miami preferred | — | 2026-12-16 |
 | **Robots and Pencils** | [Principal AI Architect](https://jobseveryhour.com/job/principal-ai-architect-robots-and-pencils/) | US remote | — | 2026-12-16 |
 | **Flex** | [Software Engineer II, Risk Engineering](https://jobseveryhour.com/job/software-engineer-ii-risk-engineering-flex/) | Remote - Global | $120K - $175K | 2026-12-16 |
 | **Telus Digital** | [Principal Solution Engineer](https://jobseveryhour.com/job/principal-solution-engineer-telus-digital/) | Remote, US | $150K - $180K | 2026-12-16 |
 | **NerdWallet** | [Senior Software Engineer, Consumer Facing Web Products](https://jobseveryhour.com/job/senior-software-engineer-consumer-facing-web-products-nerdwallet/) | NerdWallet US · Remote | $136K - $252K | 2026-12-16 |
+| **Twilio** | [Software Engineer Supernetwork](https://jobseveryhour.com/job/software-engineer-supernetwork-twilio/) | Remote - Ireland | — | 2026-12-16 |
 | **Beacon Biosignals** | [Mobile App Engineer (React Native)](https://jobseveryhour.com/job/mobile-app-engineer-react-native-beacon-biosignals/) | Boston, MA / Remote | $158K - $178K | 2026-12-16 |
 | **Axelera** | [Senior/Staff Software Engineer - Heterogeneous Computing](https://jobseveryhour.com/job/senior-staff-software-engineer-heterogeneous-computing-axelera/) | Hybrid/Remote - Europe (incl. UK) | — | 2026-12-16 |
 | **Capital Technology Group** | [Full Stack Engineer](https://jobseveryhour.com/job/full-stack-engineer-capital-technology-group-2/) | Remote (US) | $90K - $120K | 2026-12-16 |
@@ -283,33 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Bjakcareer** | [Android Developer](https://jobseveryhour.com/job/android-developer-bjakcareer-20/) | United States · Remote | — | 2026-12-16 |
 | **Bjakcareer** | [Mobile Application Developer](https://jobseveryhour.com/job/mobile-application-developer-bjakcareer-16/) | United States · Remote | — | 2026-12-16 |
 | **Bjakcareer** | [Mobile Application Developer](https://jobseveryhour.com/job/mobile-application-developer-bjakcareer-15/) | India · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Android Developer](https://jobseveryhour.com/job/android-developer-bjakcareer-19/) | Sweden · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Application Developer](https://jobseveryhour.com/job/mobile-application-developer-bjakcareer-14/) | Sweden · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer](https://jobseveryhour.com/job/mobile-developer-bjakcareer-10/) | Vietnam · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Android Developer](https://jobseveryhour.com/job/android-developer-bjakcareer-18/) | Poland · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer](https://jobseveryhour.com/job/mobile-developer-bjakcareer-9/) | Poland · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer - AI Finance Agent](https://jobseveryhour.com/job/mobile-developer-ai-finance-agent-bjakcareer-9/) | Philippines · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Android Developer](https://jobseveryhour.com/job/android-developer-bjakcareer-17/) | Germany · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Application Developer](https://jobseveryhour.com/job/mobile-application-developer-bjakcareer-12/) | Ireland · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Application Developer](https://jobseveryhour.com/job/mobile-application-developer-bjakcareer-11/) | Spain · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer](https://jobseveryhour.com/job/mobile-developer-bjakcareer-8/) | Germany · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Android Developer](https://jobseveryhour.com/job/android-developer-bjakcareer-16/) | Netherlands · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer - AI Finance Agent](https://jobseveryhour.com/job/mobile-developer-ai-finance-agent-bjakcareer-8/) | Seoul, Korea · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer](https://jobseveryhour.com/job/mobile-developer-bjakcareer-7/) | Netherlands · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Android Developer](https://jobseveryhour.com/job/android-developer-bjakcareer-15/) | Sydney, Australia · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Application Developer](https://jobseveryhour.com/job/mobile-application-developer-bjakcareer-10/) | China · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer](https://jobseveryhour.com/job/mobile-developer-bjakcareer-6/) | Sydney, Australia · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer - AI Finance Agent](https://jobseveryhour.com/job/mobile-developer-ai-finance-agent-bjakcareer-7/) | Singapore · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Android Developer](https://jobseveryhour.com/job/android-developer-bjakcareer-14/) | India · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer](https://jobseveryhour.com/job/mobile-developer-bjakcareer-5/) | India · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Android Developer](https://jobseveryhour.com/job/android-developer-bjakcareer-13/) | Vietnam · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Application Developer](https://jobseveryhour.com/job/mobile-application-developer-bjakcareer-9/) | Vietnam · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer - AI Finance Agent](https://jobseveryhour.com/job/mobile-developer-ai-finance-agent-bjakcareer-6/) | Thailand · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Android Developer](https://jobseveryhour.com/job/android-developer-bjakcareer-12/) | Philippines · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer](https://jobseveryhour.com/job/mobile-developer-bjakcareer-4/) | Philippines · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Developer](https://jobseveryhour.com/job/mobile-developer-bjakcareer-3/) | Hong Kong · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Android Developer](https://jobseveryhour.com/job/android-developer-bjakcareer-11/) | Hong Kong · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Application Developer](https://jobseveryhour.com/job/mobile-application-developer-bjakcareer-8/) | Seoul, Korea · Remote | — | 2026-12-16 |
 
 ## More
 
