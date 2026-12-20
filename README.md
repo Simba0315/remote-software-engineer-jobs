@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now: backend, frontend, full stack, mobile and platform roles. Check each job for the countries or time zones it accepts.
 
-**10,149 open right now · updated 2026-12-20.** The list below shows the 300 newest. Jobs come from
+**10,145 open right now · updated 2026-12-20.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -114,6 +114,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **European Dynamics** | [Mid-Level Java Full Stack Developer (German Speaking)](https://jobseveryhour.com/job/junior-java-web-developer-with-german-european-dynamics/) | Thessaloniki, Central Macedonia, Greece · Remote | — | 2026-12-18 |
 | **Torch Technologies** | [Full Stack Developer](https://jobseveryhour.com/job/full-stack-developer-torch-technologies/) | Buckley SFB, CO; Remote - Colorado | — | 2026-12-18 |
 | **Torch Technologies** | [Full Stack Developer](https://jobseveryhour.com/job/full-stack-developer-torch-technologies-2/) | Colorado - Remote | — | 2026-12-18 |
+| **Torch Technologies** | [Full Stack Developer](https://jobseveryhour.com/job/full-stack-developer-torch-technologies-3/) | Buckley SFB, CO; Remote - Colorado | — | 2026-12-18 |
 | **AppQuantum** | [AI-driven Game Designer](https://jobseveryhour.com/job/ai-driven-game-designer-appquantum/) | Limassol, Agios Athanasios · Remote | — |  |
 | **Inspired Thinking Group (ITG)** | [Automation Tester (3 month contract)](https://jobseveryhour.com/job/automation-tester-3-month-contract-inspired-thinking-group-itg/) | United Kingdom · Remote | — | 2026-12-18 |
 | **VetsEZ** | [Test Automation Engineer (Remote Opportunity)](https://jobseveryhour.com/job/test-automation-engineer-remote-opportunity-vetsez/) | Miami, Florida, United States · Remote | — | 2026-12-18 |
@@ -309,7 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-11/) | China · Remote | — | 2026-12-16 |
 | **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-5/) | Sydney, Australia · Remote | — | 2026-12-16 |
 | **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-3/) | Netherlands · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-13/) | Hong Kong · Remote | — | 2026-12-16 |
 
 ## More
 
