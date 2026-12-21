@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now: backend, frontend, full stack, mobile and platform roles. Check each job for the countries or time zones it accepts.
 
-**10,135 open right now · updated 2026-12-20.** The list below shows the 300 newest. Jobs come from
+**10,122 open right now · updated 2026-12-21.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -155,7 +155,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **ClickHouse** | [Cloud QA Engineer](https://jobseveryhour.com/job/cloud-qa-engineer-clickhouse/) | The Netherlands · Remote | — | 2026-12-17 |
 | **Modern Campus** | [Senior Agentic Software Engineer](https://jobseveryhour.com/job/senior-agentic-software-engineer-modern-campus/) | Remote (United States); Remote (Canada) | — | 2026-12-17 |
 | **Natera** | [Senior Software Engineer](https://jobseveryhour.com/job/senior-software-engineer-natera-2/) | US Remote | — | 2026-12-17 |
-| **PLACE Corporate** | [RPA Developer – Microsoft Power Automate (Remote/WFH)](https://jobseveryhour.com/job/rpa-developer-microsoft-power-automate-remote-wfh-place-corporate/) | Remote - Philippines | — | 2026-12-17 |
 | **Bugcrowd** | [Staff Software Engineer](https://jobseveryhour.com/job/staff-software-engineer-bugcrowd/) | Remote - India | — | 2026-12-17 |
 | **Apollo GraphQL** | [Staff Security Engineer](https://jobseveryhour.com/job/staff-security-engineer-apollo-graphql/) | US and Canada time zones (remote) | $210K - $255K | 2026-12-17 |
 | **Bugcrowd** | [Software Engineer III](https://jobseveryhour.com/job/software-engineer-iii-bugcrowd-2/) | Remote - India | — | 2026-12-17 |
@@ -310,6 +309,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-17/) | Thailand · Remote | — | 2026-12-16 |
 | **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-8/) | Singapore · Remote | — | 2026-12-16 |
 | **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-22/) | United States · Remote | — | 2026-12-16 |
+| **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-6/) | Poland · Remote | — | 2026-12-16 |
 
 ## More
 
