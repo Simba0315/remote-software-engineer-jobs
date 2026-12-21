@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now: backend, frontend, full stack, mobile and platform roles. Check each job for the countries or time zones it accepts.
 
-**10,122 open right now · updated 2026-12-21.** The list below shows the 300 newest. Jobs come from
+**10,112 open right now · updated 2026-12-21.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,9 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **GitLab** | [Staff Backend Engineer (Go), Application Lifecycle](https://jobseveryhour.com/job/staff-backend-engineer-go-application-lifecycle-gitlab/) | Remote, United Kingdom | — | 2026-12-21 |
+| **Sporty Group** | [Senior Android Engineer](https://jobseveryhour.com/job/senior-android-engineer-sporty-group/) | LATAM - Remote | — | 2026-12-21 |
+| **87seconds** | [Digital Content Specialist Intern (Graphics Design)](https://jobseveryhour.com/job/digital-content-specialist-intern-graphics-design-87seconds/) | Makati, Metro Manila, Philippines · Remote | — |  |
 | **VMG Health** | [Full-Stack Developer](https://jobseveryhour.com/job/full-stack-developer-vmg-health/) | Dallas, TX, USA · Remote | — | 2026-12-18 |
 | **Jerry.ai** | [Staff Data Scientist (growth-stage startup)](https://jobseveryhour.com/job/staff-data-scientist-growth-stage-startup-jerry-ai-4/) | New York, New York · Remote | $200K - $230K | 2026-12-19 |
 | **Goteleport** | [Staff Solutions Engineer, Public Sector](https://jobseveryhour.com/job/staff-solutions-engineer-public-sector-goteleport/) | United States (Remote) | $276K - $307K | 2026-12-19 |
@@ -190,6 +193,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **ClickHouse** | [Engineering Manager - ClickPipes Platform](https://jobseveryhour.com/job/engineering-manager-clickhouse/) | The Netherlands · Remote | — | 2026-12-17 |
 | **Zaden Technologies** | [Firmware and Software Analysis Engineer](https://jobseveryhour.com/job/firmware-and-software-analysis-engineer-zaden-technologies/) | Remote (U.S.) | $95K - $130K | 2026-12-17 |
 | **Wellhub** | [Senior Backend Software Engineer, GPS](https://jobseveryhour.com/job/senior-backend-software-engineer-gps-wellhub/) | Brazil (Remote) | — | 2026-12-17 |
+| **Pythian** | [Senior SQL Server Database Consultant](https://jobseveryhour.com/job/senior-sql-server-database-consultant-pythian/) | Romania ( remote ); North Macedonia ( Remote ); Remote (Poland); Skopje, North Macedonia; Latvia; India | — | 2026-12-17 |
 | **Pragmatike** | [GPU Server Hardware Validation Engineer](https://jobseveryhour.com/job/gpu-server-hardware-validation-engineer-pragmatike-4/) | Romania · Remote | — | 2026-12-17 |
 | **Pragmatike** | [GPU Server Hardware Validation Engineer](https://jobseveryhour.com/job/gpu-server-hardware-validation-engineer-pragmatike-3/) | Singapore · Remote | — | 2026-12-17 |
 | **Zaden Technologies** | [Autonomy Software Engineer](https://jobseveryhour.com/job/autonomy-software-engineer-zaden-technologies/) | Remote (U.S.) | $112K - $150K | 2026-12-17 |
@@ -306,10 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-10/) | Spain · Remote | — | 2026-12-16 |
 | **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-14/) | India · Remote | — | 2026-12-16 |
 | **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-20/) | Indonesia · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-17/) | Thailand · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-8/) | Singapore · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-22/) | United States · Remote | — | 2026-12-16 |
-| **Bjakcareer** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-6/) | Poland · Remote | — | 2026-12-16 |
 
 ## More
 
