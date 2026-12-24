@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.
 
-**9,597 open · 117 of the newest below · updated December 24, 2026**
+**9,591 open · 119 of the newest below · updated December 24, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/), where the button takes you to the employer's own page. Pay is shown where the employer states it.
@@ -20,7 +20,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | [Backend](#backend) | 12 |
 | [Mobile](#mobile) | 7 |
 | [Engineering managers and leads](#engineering-managers-and-leads) | 5 |
-| [Software engineering](#software-engineering) | 33 |
+| [Software engineering](#software-engineering) | 35 |
 
 ## AI, machine learning and data
 
@@ -139,7 +139,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **BJAK** | [Android Software Engineer](https://jobseveryhour.com/job/android-software-engineer-bjakcareer-30/) | Portugal · Remote · and 17 more | — | Dec 22 |
 | **BJAK** | [iOS Developer](https://jobseveryhour.com/job/ios-developer-bjakcareer-23/) | Portugal · Remote · and 18 more | — | Dec 22 |
 | **BJAK** | [Mobile Developer](https://jobseveryhour.com/job/mobile-developer-bjakcareer-2/) | China · Remote · and 8 more | — | Dec 22 |
-| **BJAK** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-23/) | Vietnam · Remote · and 15 more | — | Dec 22 |
+| **BJAK** | [Mobile Engineer](https://jobseveryhour.com/job/mobile-engineer-bjakcareer-23/) | Vietnam · Remote · and 13 more | — | Dec 22 |
 
 [Back to the top](#contents)
 
@@ -160,6 +160,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
 | **Samsara** | [Sr. Automation Engineer](https://jobseveryhour.com/job/sr-automation-engineer-samsara/) | Remote - CA; San Francisco - SF9 | $131K - $260K | Dec 23 |
+| **JoVE** | [LMS Integration Specialist](https://jobseveryhour.com/job/lms-integration-specialist-jove/) | India · Remote | — | Dec 24 |
 | **Aegis Ventures** | [QA Coordinator](https://jobseveryhour.com/job/qa-coordinator-aegis-ventures/) | Remote within the U.S. | $80K - $90K | Dec 23 |
 | **Soluna** | [Vice President of Engineering](https://jobseveryhour.com/job/vice-president-of-engineering-soluna/) | Remote (United States) | — | Dec 23 |
 | **BetterUp** | [Software Engineer, Automation and Integrations (Legal Technology)](https://jobseveryhour.com/job/software-engineer-automation-and-integrations-legal-technolo-betterup/) | Toronto (Remote) | — | Dec 23 |
@@ -172,6 +173,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Twilio** | [Software Engineer (L3)](https://jobseveryhour.com/job/software-engineer-l3-twilio-3/) | Remote - US | $145K - $163K | Dec 22 |
 | **Delaware Nation Industries** | [Senior Software Developer - 301716](https://jobseveryhour.com/job/senior-software-developer-301716-delaware-nation-industries/) | St. Louis, Missouri, United States · Remote | — | Dec 23 |
 | **WEX** | [Software Development Engineer — Mobility Engineering](https://jobseveryhour.com/job/software-development-engineer-mobility-engineering-wex/) | Seattle, Washington, United States of America; Remote, California, United States of America; Remote, Maine, United States of America | $96K - $116K | Dec 23 |
+| **JeffreyM Consulting** | [HRIS / HCM Integration Specialist](https://jobseveryhour.com/job/hris-hcm-integration-specialist-jeffreym-consulting/) | United States · Remote | $57 - $62 an hour | Dec 23 |
 | **Fortrea** | [Hosting Architect](https://jobseveryhour.com/job/hosting-architect-fortrea/) | Bangalore; Remote India | — | Dec 23 |
 | **G MASS** | [Solution Architect](https://jobseveryhour.com/job/solution-architect-g-mass/) | United States · Remote | — | Dec 23 |
 | **Celerity Consulting** | [Solution Architect](https://jobseveryhour.com/job/solution-architect-celerity-consulting-3/) | Remote | $165K - $185K | Dec 23 |
