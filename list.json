@@ -1,6 +1,6 @@
 {
  "title": "Remote Software Engineer Jobs (updated daily)",
- "intro": "Remote software engineering jobs at companies hiring now: backend, frontend, full stack, mobile and platform roles. Check each job for the countries or time zones it accepts.",
+ "intro": "Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.",
  "feed": "https://jobseveryhour.com/api/v1/lists/remote-software-engineer.json",
  "page": "https://jobseveryhour.com/categories/software-development/remote/",
  "more": [
@@ -41,5 +41,37 @@
    "https://jobseveryhour.com/with-salary/"
   ]
  ],
- "repo": "Simba0315/remote-software-engineer-jobs"
+ "repo": "Simba0315/remote-software-engineer-jobs",
+ "fields": [
+  [
+   "AI, machine learning and data",
+   "machine learning|\\bml\\b|\\bai\\b|data|deep learning|\\bllm\\b|analytics"
+  ],
+  [
+   "DevOps, cloud, platform and security",
+   "devops|cloud|platform|reliability|\\bsre\\b|infrastructure|security|network|kubernetes"
+  ],
+  [
+   "Full stack",
+   "full[- ]?stack"
+  ],
+  [
+   "Frontend",
+   "front[- ]?end|react|angular|\\bui\\b|web"
+  ],
+  [
+   "Backend",
+   "back[- ]?end|java\\b|python|golang|\\bgo\\b|ruby|rust|\\.net|node|php|api\\b"
+  ],
+  [
+   "Mobile",
+   "mobile|\\bios\\b|android|flutter|react native"
+  ],
+  [
+   "Engineering managers and leads",
+   "manager|director|head of|\\bvp\\b|lead\\b"
+  ]
+ ],
+ "rest": "Software engineering",
+ "skip": "substation|transmission|sales (?:manager|engineer)|website executive"
 }
