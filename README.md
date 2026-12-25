@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.
 
-**9,606 open · 588 of the newest below · updated December 25, 2026**
+**9,597 open · 589 of the newest below · updated December 25, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -15,7 +15,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | --- | --- |
 | [AI, machine learning and data](#ai-machine-learning-and-data) | 103 |
 | [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 75 |
-| [Full stack](#full-stack) | 39 |
+| [Full stack](#full-stack) | 40 |
 | [Frontend](#frontend) | 13 |
 | [Backend](#backend) | 49 |
 | [Mobile](#mobile) | 15 |
@@ -219,6 +219,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | **TRM Labs** | [Senior Software Engineer, Full Stack, Product Engineering](https://jobseveryhour.com/job/senior-software-engineer-full-stack-product-engineering-trm-labs-2/) | United States · Remote | $180K - $260K | Dec 24 | <a href="https://jobs.ashbyhq.com/trm-labs/92d3b3fe-284b-4d68-890f-b5b26b64bd98" rel="nofollow">Apply</a> |
+| **Humana** | [Senior Full Stack Engineer - NBA](https://jobseveryhour.com/job/senior-full-stack-engineer-nba-humana/) | Remote, Nationwide | $107K - $147K | Dec 24 | <a href="https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Senior-Full-Stack-Engineer---NBA_R-426819" rel="nofollow">Apply</a> |
 | **Talentuch** | [Full Stack Developer / CTO](https://jobseveryhour.com/job/full-stack-developer-cto-talentuch/) | Украина · Remote | — | Dec 24 | <a href="https://talentuch.breezy.hr/p/a54a8a24d7dc-full-stack-developer-cto" rel="nofollow">Apply</a> |
 | **Brigit** | [Senior Software Engineer - Fullstack, US Remote](https://jobseveryhour.com/job/senior-software-engineer-fullstack-us-remote-brigit/) | Remote, United States | $170K - $190K | Dec 23 | <a href="https://jobs.ashbyhq.com/brigit/dadfe50a-a234-481c-b284-3050d135d8ae" rel="nofollow">Apply</a> |
 | **Brigit** | [Software Engineer - Fullstack, US Remote](https://jobseveryhour.com/job/software-engineer-fullstack-us-remote-brigit/) | Remote, United States | $155K - $170K | Dec 23 | <a href="https://jobs.ashbyhq.com/brigit/ce751b1c-3d59-4ed9-bd4e-7274ead8b23c" rel="nofollow">Apply</a> |
@@ -438,6 +439,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **WeVote** | [QA Automation Engineer - Volunteer](https://jobseveryhour.com/job/qa-automation-engineer-volunteer-wevote-2/) | Remote | — | Dec 25 | <a href="https://wevote.applytojob.com/apply/T5ZDe110rP/QA-Automation-Engineer-Volunteer" rel="nofollow">Apply</a> |
 | **K2 Space** | [Principal ASIC Synthesis and Timing Engineer](https://jobseveryhour.com/job/principal-asic-synthesis-and-timing-engineer-k2-space-2/) | United States - Remote | $190K - $280K | Dec 24 | <a href="https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520180008" rel="nofollow">Apply</a> |
 | **K2 Space** | [Principal ASIC Physical Design Engineer](https://jobseveryhour.com/job/principal-asic-physical-design-engineer-k2-space-4/) | United States - Remote | $190K - $280K | Dec 24 | <a href="https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520178008" rel="nofollow">Apply</a> |
 | **K2 Space** | [Principal ASIC Package Design Engineer](https://jobseveryhour.com/job/principal-asic-package-design-engineer-k2-space-3/) | United States - Remote | $200K - $280K | Dec 24 | <a href="https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520176008" rel="nofollow">Apply</a> |
@@ -662,7 +664,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Cohere** | [Partner Solutions Architect, UAE](https://jobseveryhour.com/job/partner-solutions-architect-uae-cohere/) | Dubai · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/cohere/55505e1f-eda4-4680-a382-ac4151380ee4" rel="nofollow">Apply</a> |
 | **Cohere** | [Solutions Architect, Spain](https://jobseveryhour.com/job/solutions-architect-spain-cohere/) | Spain · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/cohere/1fbaaa8d-8479-4829-95d0-1b94de89a903" rel="nofollow">Apply</a> |
 | **Cohere** | [Solutions Architect, Benelux](https://jobseveryhour.com/job/solutions-architect-benelux-cohere/) | Netherlands · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/cohere/dfbbab9a-cf3e-4907-b566-f8c200fac816" rel="nofollow">Apply</a> |
-| **Arine** | [Client Solutions Architect](https://jobseveryhour.com/job/client-solutions-architect-arine/) | Remote (United States) | $155K - $175K | Dec 14 | <a href="https://ats.rippling.com/arine/jobs/47665de1-f188-41b3-bdd1-9005adf08a09" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
