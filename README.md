@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.
 
-**9,611 open · 588 of the newest below · updated December 25, 2026**
+**9,606 open · 588 of the newest below · updated December 25, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -17,10 +17,10 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 75 |
 | [Full stack](#full-stack) | 39 |
 | [Frontend](#frontend) | 13 |
-| [Backend](#backend) | 48 |
+| [Backend](#backend) | 49 |
 | [Mobile](#mobile) | 15 |
-| [Engineering managers and leads](#engineering-managers-and-leads) | 68 |
-| [Software engineering](#software-engineering) | 227 |
+| [Engineering managers and leads](#engineering-managers-and-leads) | 69 |
+| [Software engineering](#software-engineering) | 225 |
 
 ## AI, machine learning and data
 
@@ -284,6 +284,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Kiss My Apps** | [Payment Backend Lead](https://jobseveryhour.com/job/payment-backend-lead-kiss-my-apps/) | Ukraine · Remote | — | Dec 25 | <a href="https://jobs.ashbyhq.com/kissmyapps/710b051d-ee9b-4d4f-8732-3146f62cd39b" rel="nofollow">Apply</a> |
 | **Material Bank** | [Staff Back End Engineer](https://jobseveryhour.com/job/staff-back-end-engineer-material-bank/) | Remote | — | Dec 24 | <a href="https://boards.greenhouse.io/materialbank/jobs/8242539003?gh_jid=8242539003" rel="nofollow">Apply</a> |
 | **Capital Technology Group** | [Senior Ruby on Rails Engineer](https://jobseveryhour.com/job/senior-ruby-on-rails-engineer-capital-technology-group/) | Remote (US) | $120K - $150K | Dec 24 | <a href="https://boards.greenhouse.io/capitaltg/jobs/5336708007?gh_jid=5336708007" rel="nofollow">Apply</a> |
 | **European Dynamics** | [API & Integration Developer](https://jobseveryhour.com/job/api-integration-developer-european-dynamics-2/) | Romania · Remote | — | Dec 24 | <a href="https://apply.workable.com/j/24618E5742" rel="nofollow">Apply</a> |
@@ -392,6 +393,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Tether** | [Developer Relations Manager - WDK](https://jobseveryhour.com/job/developer-relations-manager-wdk-tether/) | Remote job · and 4 more | — | Dec 18 | <a href="https://tether.recruitee.com/o/developer-relations-manager-wdk-6" rel="nofollow">Apply</a> |
 | **EverCommerce** | [EverHealth - Senior Software Engineering Manager (Remote, US)](https://jobseveryhour.com/job/everhealth-senior-software-engineering-manager-remote-us-evercommerce/) | Remote - US | $150K - $175K | Dec 18 | <a href="https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers/job/Remote--US/EverHealth---Senior-Software-Engineering-Manager--Remote--US-_R-106797" rel="nofollow">Apply</a> |
 | **Capio** | [Tester/QA Lead](https://jobseveryhour.com/job/tester-qa-lead-capio/) | Remote | $120K - $130K | Dec 18 | <a href="https://capiogroup.applytojob.com/apply/5T9K72ki7f/TesterQA-Lead" rel="nofollow">Apply</a> |
+| **Humana** | [Lead Application Architect](https://jobseveryhour.com/job/lead-application-architect-humana/) | Remote, Nationwide | $129K - $178K | Dec 18 | <a href="https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Lead-Application-Architect_R-434026" rel="nofollow">Apply</a> |
 | **GE Vernova** | [Lead Engineer – LOCA & Containment (Remote Eligible, U.S.)](https://jobseveryhour.com/job/lead-engineer-loca-containment-remote-eligible-u-s-ge-vernova/) | Remote, Unspecified, NY, United States | $86K - $164K | Dec 18 | <a href="https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/Lead-Engineer---LOCA---Containment--Remote-Eligible--US-_R5056371-2" rel="nofollow">Apply</a> |
 | **McKesson** | [Lead, Organizational Change Management – SAP S/4 HANA Transformation](https://jobseveryhour.com/job/lead-organizational-change-management-sap-s-4-hana-transform-mckesson/) | Texas, United States; Remote | $143K - $239K | Dec 18 | <a href="https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Lead--Organizational-Change-Management----SAP-S-4-HANA-Transformation_JR0157003" rel="nofollow">Apply</a> |
 | **Ascendis Pharma** | [Senior Manager, Statistical Programming - Job ID: 2068R](https://jobseveryhour.com/job/senior-manager-statistical-programming-job-id-2068r-ascendis-pharma/) | United States · Remote | $170K - $180K | Dec 18 | <a href="https://apply.workable.com/j/91A1549C84" rel="nofollow">Apply</a> |
@@ -661,8 +663,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Cohere** | [Solutions Architect, Spain](https://jobseveryhour.com/job/solutions-architect-spain-cohere/) | Spain · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/cohere/1fbaaa8d-8479-4829-95d0-1b94de89a903" rel="nofollow">Apply</a> |
 | **Cohere** | [Solutions Architect, Benelux](https://jobseveryhour.com/job/solutions-architect-benelux-cohere/) | Netherlands · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/cohere/dfbbab9a-cf3e-4907-b566-f8c200fac816" rel="nofollow">Apply</a> |
 | **Arine** | [Client Solutions Architect](https://jobseveryhour.com/job/client-solutions-architect-arine/) | Remote (United States) | $155K - $175K | Dec 14 | <a href="https://ats.rippling.com/arine/jobs/47665de1-f188-41b3-bdd1-9005adf08a09" rel="nofollow">Apply</a> |
-| **Auror** | [Senior Software Engineer (Integrations Stream)](https://jobseveryhour.com/job/senior-software-engineer-integrations-stream-auror/) | Remote - New Zealand | NZD 140K - NZD 150K | Dec 15 | <a href="https://jobs.ashbyhq.com/auror/f444442e-8008-4a00-9f27-04d1396a1bed" rel="nofollow">Apply</a> |
-| **Agile Space Industries** | [Senior Staff Mechanical Engineer](https://jobseveryhour.com/job/senior-staff-mechanical-engineer-agile-space-industries-4/) | Denver, CO, USA · Remote | $146K - $210K | Dec 14 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4727397" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
