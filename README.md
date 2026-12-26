@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.
 
-**9,573 open · 590 of the newest below · updated December 26, 2026**
+**9,570 open · 590 of the newest below · updated December 26, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,14 +13,14 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [AI, machine learning and data](#ai-machine-learning-and-data) | 103 |
+| [AI, machine learning and data](#ai-machine-learning-and-data) | 102 |
 | [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 77 |
 | [Full stack](#full-stack) | 39 |
 | [Frontend](#frontend) | 13 |
 | [Backend](#backend) | 48 |
 | [Mobile](#mobile) | 15 |
 | [Engineering managers and leads](#engineering-managers-and-leads) | 68 |
-| [Software engineering](#software-engineering) | 227 |
+| [Software engineering](#software-engineering) | 228 |
 
 ## AI, machine learning and data
 
@@ -128,7 +128,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Sharp Performance** | [Staff Software Engineer, AI & Platform Engineering](https://jobseveryhour.com/job/staff-software-engineer-ai-platform-engineering-sharp-performance/) | Remote (United States) | $200K - $225K | Dec 15 | <a href="https://ats.rippling.com/sharp-performance/jobs/9384ee71-9025-4a3b-b1ff-f58791725b98" rel="nofollow">Apply</a> |
 | **Rubrik** | [GTM Tech Lead - AI](https://jobseveryhour.com/job/gtm-tech-lead-ai-rubrik/) | Remote, EMEA | — | Dec 15 | <a href="https://www.rubrik.com/company/careers/departments/job.8487278?gh_jid=8487278" rel="nofollow">Apply</a> |
 | **Arine** | [Staff Data Scientist](https://jobseveryhour.com/job/staff-data-scientist-arine-2/) | Remote (United States of America) | $180K - $200K | Dec 15 | <a href="https://ats.rippling.com/arine/jobs/f75c8587-f6f9-4bcf-93cb-40cba846ab5d" rel="nofollow">Apply</a> |
-| **Reddit** | [Senior Machine Learning Platform Engineer](https://jobseveryhour.com/job/senior-machine-learning-platform-engineer-reddit/) | Remote - United States | $217K - $303K | Dec 15 | <a href="https://job-boards.greenhouse.io/reddit/jobs/8486996" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -499,6 +498,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Streamline Studios** | [3D Asset Coordinator](https://jobseveryhour.com/job/3d-asset-coordinator-streamline-studios/) | Kuala Lumpur, Malaysia · Remote | — | Dec 22 | <a href="https://streamlinestudios.bamboohr.com/careers/175" rel="nofollow">Apply</a> |
 | **Codekeeper** | [QA & Verifications Specialist](https://jobseveryhour.com/job/qa-verifications-specialist-codekeeper-3/) | Remote | — | Dec 22 | <a href="https://codekeeper.applytojob.com/apply/kwxb8750Q9/QA-Verifications-Specialist" rel="nofollow">Apply</a> |
 | **Arctiq** | [Principal Architect, Autonomous Operations & Intelligence](https://jobseveryhour.com/job/principal-architect-autonomous-operations-intelligence-arctiq/) | Brentwood, Tennessee, United States · Remote | — | Dec 22 | <a href="https://arctiq.bamboohr.com/careers/386" rel="nofollow">Apply</a> |
+| **DTN** | [SaaS Solution Architect](https://jobseveryhour.com/job/saas-solution-architect-dtn/) | Dallas, TX; Remote, TX | $84K - $113K | Dec 22 | <a href="https://dtn.wd1.myworkdayjobs.com/DTN_Careers/job/Dallas-TX/SaaS-Solution-Architect_R-003173" rel="nofollow">Apply</a> |
 | **GeneDx** | [HRIS Administrator](https://jobseveryhour.com/job/hris-administrator-genedx/) | Remote | $104K - $140K | Dec 21 | <a href="https://genedx.com/careers/openings?gh_jid=4766413005" rel="nofollow">Apply</a> |
 | **Absorb** | [Salesforce Administrator](https://jobseveryhour.com/job/salesforce-administrator-absorblms/) | Remote CAN · and 1 more | — | Dec 21 | <a href="https://jobs.ashbyhq.com/absorblms/29c51aef-93c6-40fe-ad0d-20614226c779" rel="nofollow">Apply</a> |
 | **Kevel** | [Principal Engineer, In-Store Retail Media](https://jobseveryhour.com/job/principal-engineer-in-store-retail-media-kevel/) | Remote (United States); United Kingdom | — | Dec 21 | <a href="https://ats.rippling.com/kevel-careers/jobs/dd8db1af-c411-4fe0-9080-37fc18d8192d" rel="nofollow">Apply</a> |
