@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.
 
-**9,583 open · 590 of the newest below · updated December 26, 2026**
+**9,573 open · 590 of the newest below · updated December 26, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,14 +13,14 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [AI, machine learning and data](#ai-machine-learning-and-data) | 102 |
+| [AI, machine learning and data](#ai-machine-learning-and-data) | 103 |
 | [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 77 |
 | [Full stack](#full-stack) | 39 |
 | [Frontend](#frontend) | 13 |
 | [Backend](#backend) | 48 |
 | [Mobile](#mobile) | 15 |
 | [Engineering managers and leads](#engineering-managers-and-leads) | 68 |
-| [Software engineering](#software-engineering) | 228 |
+| [Software engineering](#software-engineering) | 227 |
 
 ## AI, machine learning and data
 
@@ -128,6 +128,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Sharp Performance** | [Staff Software Engineer, AI & Platform Engineering](https://jobseveryhour.com/job/staff-software-engineer-ai-platform-engineering-sharp-performance/) | Remote (United States) | $200K - $225K | Dec 15 | <a href="https://ats.rippling.com/sharp-performance/jobs/9384ee71-9025-4a3b-b1ff-f58791725b98" rel="nofollow">Apply</a> |
 | **Rubrik** | [GTM Tech Lead - AI](https://jobseveryhour.com/job/gtm-tech-lead-ai-rubrik/) | Remote, EMEA | — | Dec 15 | <a href="https://www.rubrik.com/company/careers/departments/job.8487278?gh_jid=8487278" rel="nofollow">Apply</a> |
 | **Arine** | [Staff Data Scientist](https://jobseveryhour.com/job/staff-data-scientist-arine-2/) | Remote (United States of America) | $180K - $200K | Dec 15 | <a href="https://ats.rippling.com/arine/jobs/f75c8587-f6f9-4bcf-93cb-40cba846ab5d" rel="nofollow">Apply</a> |
+| **Reddit** | [Senior Machine Learning Platform Engineer](https://jobseveryhour.com/job/senior-machine-learning-platform-engineer-reddit/) | Remote - United States | $217K - $303K | Dec 15 | <a href="https://job-boards.greenhouse.io/reddit/jobs/8486996" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -135,6 +136,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Infinisource Consulting Solutions** | [Cyber Security Architect (Air Force experience a plus)](https://jobseveryhour.com/job/cyber-security-architect-air-force-experience-a-plus-infinisource-consulting-solutions/) | Fairfax, VA, USA · Remote | — | Dec 25 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695405" rel="nofollow">Apply</a> |
 | **Tailscale** | [Software Engineer, Infrastructure & Tooling](https://jobseveryhour.com/job/software-engineer-infrastructure-tooling-tailscale/) | Remote (United States) · and 1 more | $163K - $204K | Dec 23 | <a href="https://job-boards.greenhouse.io/tailscale/jobs/4766957005" rel="nofollow">Apply</a> |
 | **Cadence Solutions** | [Senior/Staff Software Engineer, Product Security](https://jobseveryhour.com/job/senior-staff-software-engineer-product-security-cadence-solutions/) | Remote | $170K - $270K | Dec 23 | <a href="https://job-boards.greenhouse.io/solutions/jobs/4738557006" rel="nofollow">Apply</a> |
 | **Delinea** | [Staff Product Security Engineer](https://jobseveryhour.com/job/staff-or-principal-product-security-engineer-delinea/) | U.S. Remote | $162K - $202K | Dec 23 | <a href="https://jobs.ashbyhq.com/delinea/c3fe6861-88d6-4d2e-b313-535a8e3158e0" rel="nofollow">Apply</a> |
@@ -174,7 +176,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **DuckDuckGo** | [Staff Security Engineer, Agentic](https://jobseveryhour.com/job/staff-security-engineer-agentic-duck-duck-go/) | Remote | $239K | Dec 18 | <a href="https://jobs.ashbyhq.com/duck-duck-go/75e9682a-a4e8-496d-a1a8-e91c36be4a89" rel="nofollow">Apply</a> |
 | **Ditto** | [Software Engineer, Networking](https://jobseveryhour.com/job/software-engineer-networking-ditto/) | Remote (Atlanta, Washington DC, San Francisco | $175K - $272K | Dec 18 | <a href="https://jobs.ashbyhq.com/ditto/b0dcef02-36a6-434f-aaf3-0f8f689554db" rel="nofollow">Apply</a> |
 | **SimSpace** | [Senior Software Engineer - Networking](https://jobseveryhour.com/job/senior-software-engineer-networking-simspace-corporation/) | Remote - U.S. | $160K - $225K | Dec 18 | <a href="https://jobs.ashbyhq.com/simspace-corporation/32b19629-efb9-4ba4-8933-4d5a6645b5d6" rel="nofollow">Apply</a> |
-| **Infinisource Consulting Solutions** | [Cyber Security Architect (Air Force experience a plus)](https://jobseveryhour.com/job/cyber-security-architect-air-force-experience-a-plus-infinisource-consulting-solutions/) | Fairfax, VA, USA · Remote | — | Dec 18 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695405" rel="nofollow">Apply</a> |
 | **Feedzai** | [Engineering Manager - Performance & Reliability](https://jobseveryhour.com/job/engineering-manager-performance-reliability-feedzai-3/) | Spain Remote · and 1 more | — | Dec 18 | <a href="https://careers.feedzai.com/job_description?gh_jid=8501325" rel="nofollow">Apply</a> |
 | **Qumulo** | [Senior Systems Engineer (Texas) - Hybrid Cloud Storage](https://jobseveryhour.com/job/senior-systems-engineer-texas-hybrid-cloud-storage-qumulo/) | Dallas (remote) | $260K - $280K | Dec 18 | <a href="https://jobs.ashbyhq.com/qumulo/2c87ea37-cffb-48c7-91dc-e881de09ea3c" rel="nofollow">Apply</a> |
 | **Nebius** | [Site Reliability Engineer - GPU Cluster Qualification & Performance](https://jobseveryhour.com/job/site-reliability-engineer-gpu-cluster-qualification-performa-nebius/) | Amsterdam, Netherlands; Remote - Europe | — | Dec 18 | <a href="https://careers.nebius.com/?gh_jid=5084571101" rel="nofollow">Apply</a> |
@@ -543,7 +544,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Nebius** | [Senior System Engineer (Storage Virtualization Team)](https://jobseveryhour.com/job/senior-system-engineer-storage-virtualization-team-nebius/) | Amsterdam, Netherlands; Berlin, Germany; London, United Kingdom; Remote - Europe | — | Dec 18 | <a href="https://careers.nebius.com/?gh_jid=5081479101" rel="nofollow">Apply</a> |
 | **Talkspace** | [Senior Software Engineer](https://jobseveryhour.com/job/senior-software-engineer-talkspace-2/) | New York, NY (Remote) | $146K - $180K | Dec 18 | <a href="https://www.talkspace.com/careers/job?gh_jid=6232210004" rel="nofollow">Apply</a> |
 | **Pennylane** | [Staff Engineer](https://jobseveryhour.com/job/staff-engineer-pennylane/) | Remote | — | Dec 18 | <a href="https://jobs.ashbyhq.com/pennylane/e20a4334-e814-4ebf-9e00-e4238ba7bd20" rel="nofollow">Apply</a> |
-| **Motive** | [Salesforce Developer](https://jobseveryhour.com/job/salesforce-developer-motive/) | India - Remote | — | Dec 18 | <a href="https://job-boards.greenhouse.io/gomotive/jobs/8973848002" rel="nofollow">Apply</a> |
 | **Salmon Group** | [Staff Quality Engineer (MSME)](https://jobseveryhour.com/job/staff-quality-engineer-msme-salmon-group-2/) | Metro Manila · Remote | — | Dec 18 | <a href="https://jobs.ashbyhq.com/salmon-group/d6aee2cf-6af5-4bee-aa0a-a5a8eaecd50d" rel="nofollow">Apply</a> |
 | **Vanta** | [Founding Mid Market Account Executive, Canada](https://jobseveryhour.com/job/founding-mid-market-account-executive-canada-vanta/) | Remote - Canada | CA$286K - CA$336K | Dec 18 | <a href="https://jobs.ashbyhq.com/vanta/7ac110f0-8f6d-4edb-81ad-e0f8530326b2" rel="nofollow">Apply</a> |
 | **STARLIMS** | [Senior Software Engineer - LIMS Development](https://jobseveryhour.com/job/senior-software-engineer-lims-development-starlims/) | Remote | — | Dec 18 | <a href="https://starlims.applytojob.com/apply/lNzJIHw6Hl/Senior-Software-Engineer-LIMS-Development" rel="nofollow">Apply</a> |
