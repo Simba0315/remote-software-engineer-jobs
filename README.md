@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.
 
-**9,570 open · 590 of the newest below · updated December 26, 2026**
+**9,566 open · 590 of the newest below · updated December 27, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,19 +13,20 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [AI, machine learning and data](#ai-machine-learning-and-data) | 102 |
+| [AI, machine learning and data](#ai-machine-learning-and-data) | 103 |
 | [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 77 |
 | [Full stack](#full-stack) | 39 |
 | [Frontend](#frontend) | 13 |
 | [Backend](#backend) | 48 |
 | [Mobile](#mobile) | 15 |
 | [Engineering managers and leads](#engineering-managers-and-leads) | 68 |
-| [Software engineering](#software-engineering) | 228 |
+| [Software engineering](#software-engineering) | 227 |
 
 ## AI, machine learning and data
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **High 5 Games** | [Principal Platform Engineer (Java / TypeScript Microservices, AI-Built)](https://jobseveryhour.com/job/principal-platform-engineer-java-typescript-microservices-ai-high-5-games/) | Poland · Remote | — | Dec 26 | <a href="https://high5games.bamboohr.com/careers/182" rel="nofollow">Apply</a> |
 | **Jerry.ai** | [Staff Data Scientist (growth-stage startup)](https://jobseveryhour.com/job/staff-data-scientist-growth-stage-startup-jerry-ai-5/) | New York, New York · Remote | $200K - $230K | Dec 24 | <a href="https://jobs.ashbyhq.com/Jerry.ai/16966959-8840-4de2-b04c-b1a8195de1af" rel="nofollow">Apply</a> |
 | **G2i** | [Software Engineer, Embedded Systems (AI Task Creation)](https://jobseveryhour.com/job/software-engineer-embedded-systems-ai-task-creation-g2i/) | Remote | — | Dec 23 | <a href="https://jobs.ashbyhq.com/g2i/6e444203-60e7-45f8-af53-9c3bea754a7d" rel="nofollow">Apply</a> |
 | **G2i** | [Software Engineer, Navigation and Positioning (AI Task Creation)](https://jobseveryhour.com/job/software-engineer-navigation-and-positioning-ai-task-creatio-g2i/) | Remote | — | Dec 23 | <a href="https://jobs.ashbyhq.com/g2i/3332adcc-8e94-4bbe-b2ff-11f03f6aa3d2" rel="nofollow">Apply</a> |
@@ -91,7 +92,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Intetics** | [Data Architect (English and French)](https://jobseveryhour.com/job/data-architect-english-and-french-intetics/) | Cameroon · Remote | — | Dec 18 | <a href="https://apply.workable.com/j/069F3C1C87" rel="nofollow">Apply</a> |
 | **Intetics** | [ML Engineer / AI Architect (English and French)](https://jobseveryhour.com/job/ml-engineer-ai-architect-english-and-french-intetics/) | Mauritius · Remote | — | Dec 18 | <a href="https://apply.workable.com/j/E047F6CAF7" rel="nofollow">Apply</a> |
 | **ESC** | [Salesforce Data 360 & Marketing Cloud Architect](https://jobseveryhour.com/job/salesforce-data-360-marketing-cloud-architect-esc/) | Remote | — | Dec 18 | <a href="https://esccorp.applytojob.com/apply/X4QRoUGjhF/Salesforce-Data-360-Marketing-Cloud-Architect" rel="nofollow">Apply</a> |
-| **WEX** | [AI Principal Engineer](https://jobseveryhour.com/job/ai-principal-engineer-wex/) | Remote, Maine, United States of America | $250K - $289K | Dec 18 | <a href="https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/US---Remote/AI-Principal-Engineer_R21940" rel="nofollow">Apply</a> |
 | **Capital One** | [Sr. Staff Data Engineer (Remote -Eligible)](https://jobseveryhour.com/job/sr-staff-data-engineer-remote-eligible-capital-one/) | McLean, VA; US Remote; Richmond, VA | $286K - $327K | Dec 18 | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Staff-Data-Engineer--Remote--Eligible-_R1002715-1" rel="nofollow">Apply</a> |
 | **STARLIMS** | [Engineering Manager, AI](https://jobseveryhour.com/job/engineering-manager-ai-starlims/) | Remote | — | Dec 18 | <a href="https://starlims.applytojob.com/apply/9RY4f8bh67/Engineering-Manager-AI" rel="nofollow">Apply</a> |
 | **Evio** | [Associate AI Software Engineer](https://jobseveryhour.com/job/associate-ai-software-engineer-evio/) | Remote, United States | $85K - $100K | Dec 17 | <a href="https://job-boards.greenhouse.io/evio/jobs/4765515005" rel="nofollow">Apply</a> |
@@ -128,6 +128,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Sharp Performance** | [Staff Software Engineer, AI & Platform Engineering](https://jobseveryhour.com/job/staff-software-engineer-ai-platform-engineering-sharp-performance/) | Remote (United States) | $200K - $225K | Dec 15 | <a href="https://ats.rippling.com/sharp-performance/jobs/9384ee71-9025-4a3b-b1ff-f58791725b98" rel="nofollow">Apply</a> |
 | **Rubrik** | [GTM Tech Lead - AI](https://jobseveryhour.com/job/gtm-tech-lead-ai-rubrik/) | Remote, EMEA | — | Dec 15 | <a href="https://www.rubrik.com/company/careers/departments/job.8487278?gh_jid=8487278" rel="nofollow">Apply</a> |
 | **Arine** | [Staff Data Scientist](https://jobseveryhour.com/job/staff-data-scientist-arine-2/) | Remote (United States of America) | $180K - $200K | Dec 15 | <a href="https://ats.rippling.com/arine/jobs/f75c8587-f6f9-4bcf-93cb-40cba846ab5d" rel="nofollow">Apply</a> |
+| **Reddit** | [Senior Machine Learning Platform Engineer](https://jobseveryhour.com/job/senior-machine-learning-platform-engineer-reddit/) | Remote - United States | $217K - $303K | Dec 15 | <a href="https://job-boards.greenhouse.io/reddit/jobs/8486996" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -451,6 +452,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **JoVE** | [LMS Integration Specialist (LATAM)](https://jobseveryhour.com/job/lms-integration-specialist-latam-jove/) | Argentina · Remote | — | Dec 24 | <a href="https://apply.workable.com/j/E529150DF9" rel="nofollow">Apply</a> |
 | **ModMed Technologies** | [NetSuite Engineer](https://jobseveryhour.com/job/netsuite-engineer-modmed-technologies/) | Remote - USA | — | Dec 24 | <a href="https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/NetSuite-Engineer_R5476" rel="nofollow">Apply</a> |
 | **CKH** | [Senior Accountant GL – Month-End Close & GR/IR (SAP)](https://jobseveryhour.com/job/senior-accountant-gl-month-end-close-gr-ir-sap-ckh-2/) | Buenos Aires, Argentina · Remote | — | Dec 24 | <a href="https://ckh-group.breezy.hr/p/cf9ff4932b04-senior-accountant-gl-month-end-close-gr-ir-sap" rel="nofollow">Apply</a> |
+| **Berkeley Research Group** | [ServiceNow Administrator](https://jobseveryhour.com/job/servicenow-administrator-thinkbrg-com/) | Remote - Washington, DC; Emeryville, CA; Chicago, IL | — | Dec 24 | <a href="https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Remote---Washington-DC/ServiceNow-Administrator_JR101328" rel="nofollow">Apply</a> |
 | **Aegis Ventures** | [QA Coordinator](https://jobseveryhour.com/job/qa-coordinator-aegis-ventures/) | Remote within the U.S. | $80K - $90K | Dec 23 | <a href="https://job-boards.greenhouse.io/aegisventures/jobs/4738527006" rel="nofollow">Apply</a> |
 | **Soluna** | [Vice President of Engineering](https://jobseveryhour.com/job/vice-president-of-engineering-soluna/) | Remote (United States) | — | Dec 23 | <a href="https://ats.rippling.com/soluna-us-services-llc/jobs/ec0e6bc9-b419-47f7-a49e-065f26429519" rel="nofollow">Apply</a> |
 | **BetterUp** | [Software Engineer, Automation and Integrations (Legal Technology)](https://jobseveryhour.com/job/software-engineer-automation-and-integrations-legal-technolo-betterup/) | Toronto (Remote) | — | Dec 23 | <a href="https://jobs.ashbyhq.com/betterup/919df0ae-b219-4025-bc81-4a25812e53e7" rel="nofollow">Apply</a> |
@@ -505,7 +507,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Horizon Industries** | [Application Programmer (EBS) - DLA](https://jobseveryhour.com/job/application-programmer-ebs-dla-horizon-industries/) | Remote | $115K - $125K | Dec 21 | <a href="https://job-boards.greenhouse.io/horizonindustrieslimited/jobs/5517617008" rel="nofollow">Apply</a> |
 | **Precise Software Solutions** | [Software Test Engineer](https://jobseveryhour.com/job/software-test-engineer-precise-software-solutions/) | Rockville, MD, USA · Remote | — | Dec 21 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748440" rel="nofollow">Apply</a> |
 | **Karoo Health** | [Senior Software Engineer](https://jobseveryhour.com/job/senior-software-engineer-karoo-health-2/) | Remote (Denver, CO, US) | — | Dec 21 | <a href="https://ats.rippling.com/karoo-health/jobs/78f0af36-dc0f-48b9-9659-f1ed1732f64b" rel="nofollow">Apply</a> |
-| **Nava PBC** | [Software Engineer (AWS Connect)](https://jobseveryhour.com/job/software-engineer-aws-connect-nava-pbc/) | Remote, United States | $114K - $128K | Dec 21 | <a href="https://job-boards.greenhouse.io/navapbc/jobs/4562240009" rel="nofollow">Apply</a> |
 | **Precise Software Solutions** | [Business Systems Analyst](https://jobseveryhour.com/job/business-systems-analyst-precise-software-solutions/) | Rockville, MD, USA · Remote | — | Dec 21 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747070" rel="nofollow">Apply</a> |
 | **C5MI Insight** | [SAP EWM Solution Architect](https://jobseveryhour.com/job/sap-ewm-solution-architect-c5mi-insight/) | Remote - United States | $145K - $180K | Dec 21 | <a href="https://job-boards.greenhouse.io/c5miinsightllc/jobs/4557303009" rel="nofollow">Apply</a> |
 | **PUNCH Cyber Analytics** | [Senior Software Engineer](https://jobseveryhour.com/job/senior-software-engineer-punch-cyber-analytics/) | United States; Reston, Virginia, United States · Remote | — | Dec 21 | <a href="https://punch-cyber-analytics-group.breezy.hr/p/54b87864a027-senior-software-engineer" rel="nofollow">Apply</a> |
@@ -553,7 +554,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Coursedog** | [Member of Technical Staff, Product Engineering](https://jobseveryhour.com/job/member-of-technical-staff-product-engineering-coursedog/) | United States · Remote | $150K - $170K | Dec 18 | <a href="https://apply.workable.com/j/7678D04A5A" rel="nofollow">Apply</a> |
 | **WiredPeople** | [Software Engineer II](https://jobseveryhour.com/job/software-engineer-ii-wiredpeople/) | Remote, United States | — | Dec 18 | <a href="https://wiredpeople.applytojob.com/apply/CeITp62xsR/Software-Engineer-II" rel="nofollow">Apply</a> |
 | **Valorx** | [Software Engineer](https://jobseveryhour.com/job/software-engineer-valorx/) | Remote | — | Dec 18 | <a href="https://valorx.applytojob.com/apply/KPQqHCVbId/Software-Engineer" rel="nofollow">Apply</a> |
-| **C.H. Robinson** | [Senior Software Engineer](https://jobseveryhour.com/job/senior-software-engineer-c-h-robinson-4/) | Eden Prairie, MN United States of America · Remote | $134K - $226K | Dec 18 | <a href="https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Senior-Software-Engineer_R48798" rel="nofollow">Apply</a> |
 | **EverCommerce** | [EverHealth - Software Engineer (Remote, US)](https://jobseveryhour.com/job/everhealth-software-engineer-remote-us-evercommerce/) | Remote - US | $130K - $150K | Dec 18 | <a href="https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers/job/Remote--US/EverHealth---Software-Engineer--Remote--US-_R-106799" rel="nofollow">Apply</a> |
 | **McKesson** | [Software Developer](https://jobseveryhour.com/job/software-developer-mckesson-3/) | Richmond, Virginia, United States; Irving, Texas, United States; Remote | $104K - $172K | Dec 18 | <a href="https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Richmond-Metro/Software-Developer_JR0149395" rel="nofollow">Apply</a> |
 | **BarnstormVFX** | [NEW YORK - Motion Graphics Artist](https://jobseveryhour.com/job/new-york-motion-graphics-artist-barnstormvfx/) | Remote, United States | $35 - $55 an hour | Dec 18 | <a href="https://barnstormvfx.bamboohr.com/careers/216" rel="nofollow">Apply</a> |
