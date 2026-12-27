@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.
 
-**9,566 open · 590 of the newest below · updated December 27, 2026**
+**9,554 open · 589 of the newest below · updated December 27, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,14 +13,14 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [AI, machine learning and data](#ai-machine-learning-and-data) | 103 |
+| [AI, machine learning and data](#ai-machine-learning-and-data) | 104 |
 | [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 77 |
 | [Full stack](#full-stack) | 39 |
 | [Frontend](#frontend) | 13 |
 | [Backend](#backend) | 48 |
 | [Mobile](#mobile) | 15 |
-| [Engineering managers and leads](#engineering-managers-and-leads) | 68 |
-| [Software engineering](#software-engineering) | 227 |
+| [Engineering managers and leads](#engineering-managers-and-leads) | 67 |
+| [Software engineering](#software-engineering) | 226 |
 
 ## AI, machine learning and data
 
@@ -129,6 +129,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Rubrik** | [GTM Tech Lead - AI](https://jobseveryhour.com/job/gtm-tech-lead-ai-rubrik/) | Remote, EMEA | — | Dec 15 | <a href="https://www.rubrik.com/company/careers/departments/job.8487278?gh_jid=8487278" rel="nofollow">Apply</a> |
 | **Arine** | [Staff Data Scientist](https://jobseveryhour.com/job/staff-data-scientist-arine-2/) | Remote (United States of America) | $180K - $200K | Dec 15 | <a href="https://ats.rippling.com/arine/jobs/f75c8587-f6f9-4bcf-93cb-40cba846ab5d" rel="nofollow">Apply</a> |
 | **Reddit** | [Senior Machine Learning Platform Engineer](https://jobseveryhour.com/job/senior-machine-learning-platform-engineer-reddit/) | Remote - United States | $217K - $303K | Dec 15 | <a href="https://job-boards.greenhouse.io/reddit/jobs/8486996" rel="nofollow">Apply</a> |
+| **Reddit** | [Machine Learning Platform Engineer](https://jobseveryhour.com/job/machine-learning-platform-engineer-reddit/) | Remote - United States | $186K - $260K | Dec 15 | <a href="https://job-boards.greenhouse.io/reddit/jobs/8486997" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -363,7 +364,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| **Progress Partners** | [Engineering Director](https://jobseveryhour.com/job/engineering-director-progress-partners/) | European Union · Remote | — | Dec 24 | <a href="https://jobs.ashbyhq.com/progress-partners/90a55629-aa42-4397-8227-cff7b36a2b97" rel="nofollow">Apply</a> |
 | **Axle** | [IT Operations Technical Lead](https://jobseveryhour.com/job/it-operations-technical-lead-axle/) | Remote | $150K - $170K | Dec 24 | <a href="https://job-boards.greenhouse.io/axle/jobs/5336665007" rel="nofollow">Apply</a> |
 | **GitLab** | [Engineering Manager, Trigger and Catalogue](https://jobseveryhour.com/job/engineering-manager-trigger-and-catalogue-gitlab/) | Remote, United Kingdom | — | Dec 23 | <a href="https://job-boards.greenhouse.io/gitlab/jobs/8976312002" rel="nofollow">Apply</a> |
 | **eSimplicity** | [Lead Integration Engineer](https://jobseveryhour.com/job/lead-integration-engineer-esimplicity/) | Columbia, MD, USA · Remote | $117K - $181K | Dec 22 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751168" rel="nofollow">Apply</a> |
@@ -598,7 +598,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **cFocus Software** | [Mid-Level Application Developer - DHS](https://jobseveryhour.com/job/mid-level-application-developer-dhs-cfocus-software/) | Remote | — | Dec 17 | <a href="https://cfocussoftware.applytojob.com/apply/iybatrKUXx/MidLevel-Application-Developer-DHS" rel="nofollow">Apply</a> |
 | **DRT Strategies** | [GIS Application Developer](https://jobseveryhour.com/job/gis-application-developer-drt-strategies-2/) | Remote | $45 - $60 an hour | Dec 17 | <a href="https://drtstrategies.applytojob.com/apply/TV8WF93Z88/GIS-Application-Developer" rel="nofollow">Apply</a> |
 | **Lawelawe Defense** | [Software Engineer - Associate](https://jobseveryhour.com/job/software-engineer-associate-lawelawe-defense/) | Remote | — | Dec 17 | <a href="https://lawelawedefenseinc.applytojob.com/apply/0XeNfdajIV/Software-Engineer-Associate" rel="nofollow">Apply</a> |
-| **BCBST** | [Associate Software Engineer II](https://jobseveryhour.com/job/associate-software-engineer-ii-bcbst-2/) | Remote, Chattanooga, TN | — | Dec 17 | <a href="https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Software-Engineer-II_R-52243" rel="nofollow">Apply</a> |
 | **Bonterra** | [EA-Senior Software Engineer](https://jobseveryhour.com/job/ea-senior-software-engineer-bonterra-2/) | Remote, United States | $96K - $125K | Dec 17 | <a href="https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/EA-Senior-Software-Engineer_R2026-0501-1" rel="nofollow">Apply</a> |
 | **EveryAction** | [EA-Senior Software Engineer](https://jobseveryhour.com/job/ea-senior-software-engineer-everyaction-2/) | Remote, United States | $96K - $125K | Dec 17 | <a href="https://bonterra.wd1.myworkdayjobs.com/ngpvan/job/Remote-United-States/EA-Senior-Software-Engineer_R2026-0501-2" rel="nofollow">Apply</a> |
 | **McKesson** | [Software Engineer - Finance Systems](https://jobseveryhour.com/job/software-engineer-finance-systems-mckesson/) | Richmond, Virginia, United States; Remote | $102K - $170K | Dec 17 | <a href="https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-VA-Richmond/Software-Engineer---Finance-Systems_JR0158752" rel="nofollow">Apply</a> |
