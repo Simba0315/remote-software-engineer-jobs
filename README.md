@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.
 
-**9,554 open · 589 of the newest below · updated December 27, 2026**
+**9,558 open · 590 of the newest below · updated December 27, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,14 +13,14 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [AI, machine learning and data](#ai-machine-learning-and-data) | 104 |
-| [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 77 |
+| [AI, machine learning and data](#ai-machine-learning-and-data) | 102 |
+| [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 78 |
 | [Full stack](#full-stack) | 39 |
 | [Frontend](#frontend) | 13 |
 | [Backend](#backend) | 48 |
 | [Mobile](#mobile) | 15 |
 | [Engineering managers and leads](#engineering-managers-and-leads) | 67 |
-| [Software engineering](#software-engineering) | 226 |
+| [Software engineering](#software-engineering) | 228 |
 
 ## AI, machine learning and data
 
@@ -128,8 +128,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Sharp Performance** | [Staff Software Engineer, AI & Platform Engineering](https://jobseveryhour.com/job/staff-software-engineer-ai-platform-engineering-sharp-performance/) | Remote (United States) | $200K - $225K | Dec 15 | <a href="https://ats.rippling.com/sharp-performance/jobs/9384ee71-9025-4a3b-b1ff-f58791725b98" rel="nofollow">Apply</a> |
 | **Rubrik** | [GTM Tech Lead - AI](https://jobseveryhour.com/job/gtm-tech-lead-ai-rubrik/) | Remote, EMEA | — | Dec 15 | <a href="https://www.rubrik.com/company/careers/departments/job.8487278?gh_jid=8487278" rel="nofollow">Apply</a> |
 | **Arine** | [Staff Data Scientist](https://jobseveryhour.com/job/staff-data-scientist-arine-2/) | Remote (United States of America) | $180K - $200K | Dec 15 | <a href="https://ats.rippling.com/arine/jobs/f75c8587-f6f9-4bcf-93cb-40cba846ab5d" rel="nofollow">Apply</a> |
-| **Reddit** | [Senior Machine Learning Platform Engineer](https://jobseveryhour.com/job/senior-machine-learning-platform-engineer-reddit/) | Remote - United States | $217K - $303K | Dec 15 | <a href="https://job-boards.greenhouse.io/reddit/jobs/8486996" rel="nofollow">Apply</a> |
-| **Reddit** | [Machine Learning Platform Engineer](https://jobseveryhour.com/job/machine-learning-platform-engineer-reddit/) | Remote - United States | $186K - $260K | Dec 15 | <a href="https://job-boards.greenhouse.io/reddit/jobs/8486997" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -137,6 +135,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **ClickHouse** | [Senior Cloud Platform Engineer - Control Plane](https://jobseveryhour.com/job/senior-cloud-platform-engineer-control-plane-clickhouse/) | United States · Remote | $150K - $240K | Dec 27 | <a href="https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d" rel="nofollow">Apply</a> |
 | **Infinisource Consulting Solutions** | [Cyber Security Architect (Air Force experience a plus)](https://jobseveryhour.com/job/cyber-security-architect-air-force-experience-a-plus-infinisource-consulting-solutions/) | Fairfax, VA, USA · Remote | — | Dec 25 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695405" rel="nofollow">Apply</a> |
 | **Tailscale** | [Software Engineer, Infrastructure & Tooling](https://jobseveryhour.com/job/software-engineer-infrastructure-tooling-tailscale/) | Remote (United States) · and 1 more | $163K - $204K | Dec 23 | <a href="https://job-boards.greenhouse.io/tailscale/jobs/4766957005" rel="nofollow">Apply</a> |
 | **Cadence Solutions** | [Senior/Staff Software Engineer, Product Security](https://jobseveryhour.com/job/senior-staff-software-engineer-product-security-cadence-solutions/) | Remote | $170K - $270K | Dec 23 | <a href="https://job-boards.greenhouse.io/solutions/jobs/4738557006" rel="nofollow">Apply</a> |
@@ -438,6 +437,9 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Joyteractive** | [Game Producer (R&D)](https://jobseveryhour.com/job/game-producer-r-d-joyteractive/) | Poland · Remote | — | Dec 27 | <a href="https://jobs.ashbyhq.com/Joyteractive/14547be5-7373-4d82-9138-0fa7c5f10994" rel="nofollow">Apply</a> |
+| **Neuroscale** | [Founding Software Engineer](https://jobseveryhour.com/job/founding-software-engineer-neuroscale/) | Remote | $150K - $200K | Dec 27 | <a href="https://jobs.ashbyhq.com/neuroscale/3429ea22-6e60-4e7d-8e78-f7d6f708c995" rel="nofollow">Apply</a> |
+| **NPR** | [Senior Salesforce Administrator](https://jobseveryhour.com/job/senior-salesforce-administrator-npr/) | Remote | $133K - $152K | Dec 27 | <a href="https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4764639005" rel="nofollow">Apply</a> |
 | **K2 Space** | [Principal ASIC Synthesis and Timing Engineer](https://jobseveryhour.com/job/principal-asic-synthesis-and-timing-engineer-k2-space-2/) | United States - Remote | $190K - $280K | Dec 24 | <a href="https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520180008" rel="nofollow">Apply</a> |
 | **K2 Space** | [Principal ASIC Physical Design Engineer](https://jobseveryhour.com/job/principal-asic-physical-design-engineer-k2-space-4/) | United States - Remote | $190K - $280K | Dec 24 | <a href="https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520178008" rel="nofollow">Apply</a> |
 | **K2 Space** | [Principal ASIC Package Design Engineer](https://jobseveryhour.com/job/principal-asic-package-design-engineer-k2-space-3/) | United States - Remote | $200K - $280K | Dec 24 | <a href="https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520176008" rel="nofollow">Apply</a> |
@@ -663,7 +665,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Cohere** | [Solutions Architect, UK](https://jobseveryhour.com/job/solutions-architect-uk-cohere/) | United Kingdom · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177" rel="nofollow">Apply</a> |
 | **Cohere** | [Partner Solutions Architect, UAE](https://jobseveryhour.com/job/partner-solutions-architect-uae-cohere/) | Dubai · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/cohere/55505e1f-eda4-4680-a382-ac4151380ee4" rel="nofollow">Apply</a> |
 | **Cohere** | [Solutions Architect, Spain](https://jobseveryhour.com/job/solutions-architect-spain-cohere/) | Spain · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/cohere/1fbaaa8d-8479-4829-95d0-1b94de89a903" rel="nofollow">Apply</a> |
-| **Cohere** | [Solutions Architect, Benelux](https://jobseveryhour.com/job/solutions-architect-benelux-cohere/) | Netherlands · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/cohere/dfbbab9a-cf3e-4907-b566-f8c200fac816" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
