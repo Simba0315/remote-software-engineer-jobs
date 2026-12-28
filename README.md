@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.
 
-**9,558 open · 590 of the newest below · updated December 27, 2026**
+**9,541 open · 590 of the newest below · updated December 28, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -14,13 +14,13 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | Section | Jobs |
 | --- | --- |
 | [AI, machine learning and data](#ai-machine-learning-and-data) | 102 |
-| [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 78 |
-| [Full stack](#full-stack) | 39 |
+| [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 79 |
+| [Full stack](#full-stack) | 37 |
 | [Frontend](#frontend) | 13 |
 | [Backend](#backend) | 48 |
 | [Mobile](#mobile) | 15 |
 | [Engineering managers and leads](#engineering-managers-and-leads) | 67 |
-| [Software engineering](#software-engineering) | 228 |
+| [Software engineering](#software-engineering) | 229 |
 
 ## AI, machine learning and data
 
@@ -135,6 +135,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Xenon7** | [Engineer - HPC Platform](https://jobseveryhour.com/job/engineer-hpc-platform-xenon7/) | Chicago, Illinois, United States · Remote | — | Dec 28 | <a href="https://apply.workable.com/j/8D8497AB94" rel="nofollow">Apply</a> |
 | **ClickHouse** | [Senior Cloud Platform Engineer - Control Plane](https://jobseveryhour.com/job/senior-cloud-platform-engineer-control-plane-clickhouse/) | United States · Remote | $150K - $240K | Dec 27 | <a href="https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d" rel="nofollow">Apply</a> |
 | **Infinisource Consulting Solutions** | [Cyber Security Architect (Air Force experience a plus)](https://jobseveryhour.com/job/cyber-security-architect-air-force-experience-a-plus-infinisource-consulting-solutions/) | Fairfax, VA, USA · Remote | — | Dec 25 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695405" rel="nofollow">Apply</a> |
 | **Tailscale** | [Software Engineer, Infrastructure & Tooling](https://jobseveryhour.com/job/software-engineer-infrastructure-tooling-tailscale/) | Remote (United States) · and 1 more | $163K - $204K | Dec 23 | <a href="https://job-boards.greenhouse.io/tailscale/jobs/4766957005" rel="nofollow">Apply</a> |
@@ -255,8 +256,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **EX Squared** | [Mid Full Stack Developer (.Net + Java + TypeScript)](https://jobseveryhour.com/job/mid-full-stack-developer-net-java-typescript-ex-squared/) | Costa Rica · Remote · and 1 more | — | Dec 16 | <a href="https://exsquared.bamboohr.com/careers/293" rel="nofollow">Apply</a> |
 | **Helpware** | [Senior Fullstack Engineer Java, React](https://jobseveryhour.com/job/senior-fullstack-engineer-java-react-helpware/) | Mexico; Brazil; Argentina · Remote | — | Dec 16 | <a href="https://helpware-inc.breezy.hr/p/948772b20878-senior-fullstack-engineer-java-react" rel="nofollow">Apply</a> |
 | **Pharmacy Data Management** | [Lead Senior Full Stack Engineer PBM/PBA](https://jobseveryhour.com/job/lead-senior-full-stack-engineer-pbm-pba-pharmacy-data-management/) | Youngstown, Ohio, United States · Remote | — | Dec 16 | <a href="https://pdmi.breezy.hr/p/2bca398564d0-lead-senior-full-stack-engineer-pbm-pba" rel="nofollow">Apply</a> |
-| **ElevenLabs** | [Full-Stack Engineer (Backend Leaning) - Poland](https://jobseveryhour.com/job/full-stack-engineer-backend-leaning-poland-elevenlabs/) | Poland · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b" rel="nofollow">Apply</a> |
-| **ElevenLabs** | [Full-Stack Engineer (Front-End Leaning) - Poland](https://jobseveryhour.com/job/full-stack-engineer-front-end-leaning-poland-elevenlabs/) | Poland · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df" rel="nofollow">Apply</a> |
 | **ElevenLabs** | [Full-Stack Engineer - Poland](https://jobseveryhour.com/job/full-stack-engineer-poland-elevenlabs/) | Poland · Remote | — | Dec 15 | <a href="https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b" rel="nofollow">Apply</a> |
 | **Second Nature** | [Staff Fullstack Software Engineer](https://jobseveryhour.com/job/staff-fullstack-software-engineer-second-nature/) | Remote, USA | $175K - $195K | Dec 15 | <a href="https://jobs.ashbyhq.com/second-nature/b66abae1-3983-4447-a865-60393a9013eb" rel="nofollow">Apply</a> |
 
@@ -437,6 +436,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **GE Vernova** | [Field Engineer Intern](https://jobseveryhour.com/job/field-engineer-intern-ge-vernova/) | Remote, จ. อำนาจเจริญ, Thailand | — | Dec 28 | <a href="https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/Field-Engineer-Intern_R5062973-2" rel="nofollow">Apply</a> |
 | **Joyteractive** | [Game Producer (R&D)](https://jobseveryhour.com/job/game-producer-r-d-joyteractive/) | Poland · Remote | — | Dec 27 | <a href="https://jobs.ashbyhq.com/Joyteractive/14547be5-7373-4d82-9138-0fa7c5f10994" rel="nofollow">Apply</a> |
 | **Neuroscale** | [Founding Software Engineer](https://jobseveryhour.com/job/founding-software-engineer-neuroscale/) | Remote | $150K - $200K | Dec 27 | <a href="https://jobs.ashbyhq.com/neuroscale/3429ea22-6e60-4e7d-8e78-f7d6f708c995" rel="nofollow">Apply</a> |
 | **NPR** | [Senior Salesforce Administrator](https://jobseveryhour.com/job/senior-salesforce-administrator-npr/) | Remote | $133K - $152K | Dec 27 | <a href="https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4764639005" rel="nofollow">Apply</a> |
