@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.
 
-**9,398 open · 586 of the newest below · updated January 1, 2027**
+**9,401 open · 586 of the newest below · updated January 1, 2027**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,14 +13,14 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [AI, machine learning and data](#ai-machine-learning-and-data) | 101 |
-| [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 82 |
+| [AI, machine learning and data](#ai-machine-learning-and-data) | 99 |
+| [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 81 |
 | [Full stack](#full-stack) | 33 |
 | [Frontend](#frontend) | 17 |
 | [Backend](#backend) | 55 |
 | [Mobile](#mobile) | 14 |
 | [Engineering managers and leads](#engineering-managers-and-leads) | 62 |
-| [Software engineering](#software-engineering) | 222 |
+| [Software engineering](#software-engineering) | 225 |
 
 ## AI, machine learning and data
 
@@ -125,8 +125,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **CCC Intelligent Solutions** | [Tech Lead - Machine Learning](https://jobseveryhour.com/job/senior-manager-machine-learning-ccc-intelligent-solutions/) | Chicago (Green St), IL · Remote | $137K - $215K | Dec 17 | <a href="https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/Senior-Manager---Machine-Learning_0014570" rel="nofollow">Apply</a> |
 | **VivSoft Technologies** | [SAP S/4HANA Technical Data and Integration SME](https://jobseveryhour.com/job/sap-s-4hana-technical-data-and-integration-sme-vivsoft-technologies/) | Remote | — | Dec 17 | <a href="https://vivsofttechnologiesfa.applytojob.com/apply/HtpuRpo3YE/SAP-S4HANA-Technical-Data-And-Integration-SME" rel="nofollow">Apply</a> |
 | **Amae Health** | [Staff Applied AI/ML Engineer - Clinical](https://jobseveryhour.com/job/staff-applied-ai-ml-engineer-clinical-amae-health/) | Remote and/or San Francisco, CA | $185K - $210K | Dec 16 | <a href="https://job-boards.greenhouse.io/amaehealth/jobs/4552432009" rel="nofollow">Apply</a> |
-| **Virtasant** | [Senior Software Engineer – ML Distributed Training Platform](https://jobseveryhour.com/job/senior-software-engineer-ml-distributed-training-platform-virtasant/) | Austin, TX, United States · Remote | — | Dec 16 | <a href="https://virtasant.teamtailor.com/jobs/8899322-senior-software-engineer-ml-distributed-training-platform" rel="nofollow">Apply</a> |
-| **Robots and Pencils** | [Principal AI Architect - L5 - CCC - CAN](https://jobseveryhour.com/job/principal-ai-architect-l5-ccc-can-robots-and-pencils/) | CA Remote | — | Dec 16 | <a href="https://job-boards.greenhouse.io/robotsandpencils/jobs/5512988008" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -134,7 +132,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| **Dropbox** | [Infrastructure Software Engineer, Fleet Automation](https://jobseveryhour.com/job/infrastructure-software-engineer-fleet-automation-dropbox/) | Remote - US: Select locations | $163K - $248K | Dec 31 | <a href="https://jobs.dropbox.com/listing/8522670?gh_jid=8522670" rel="nofollow">Apply</a> |
+| **Dropbox** | [Infrastructure Software Engineer, Fleet Automation](https://jobseveryhour.com/job/infrastructure-software-engineer-fleet-automation-dropbox/) | Remote - US: Select locations | $168K - $256K | Dec 31 | <a href="https://jobs.dropbox.com/listing/8522670?gh_jid=8522670" rel="nofollow">Apply</a> |
 | **Engine** | [Security Engineering Manager](https://jobseveryhour.com/job/security-engineering-manager-engine/) | Remote - US | $191K - $225K | Dec 31 | <a href="https://job-boards.greenhouse.io/engine/jobs/8246915003" rel="nofollow">Apply</a> |
 | **Juniper Square** | [Staff Software Engineer, Application Security](https://jobseveryhour.com/job/staff-software-engineer-application-security-junipersquare/) | Americas (USA or Canada) · Remote | CA$225K - CA$265K | Dec 30 | <a href="https://jobs.ashbyhq.com/junipersquare/2da6c5b8-2887-4bf9-beb1-7c4962af9083" rel="nofollow">Apply</a> |
 | **Astra** | [Senior Platform Engineer](https://jobseveryhour.com/job/senior-platform-engineer-astra-3/) | Remote - US Only | $190K - $230K | Dec 29 | <a href="https://jobs.ashbyhq.com/astra/85016540-bb4c-4d6f-8040-766a509ec6d5" rel="nofollow">Apply</a> |
@@ -215,7 +213,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Oshkosh Corporation** | [Cybersecurity Engineer Principal](https://jobseveryhour.com/job/cybersecurity-engineer-principal-oshkosh-corporation/) | Oshkosh, Wisconsin, United States; Remote, United States | $136K - $242K | Dec 17 | <a href="https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Cybersecurity-Engineer-Principal_R52355" rel="nofollow">Apply</a> |
 | **MeridianLink** | [Staff Software Engineer - Core Lending Platform](https://jobseveryhour.com/job/staff-software-engineer-core-lending-platform-meridianlink/) | US Remote | $126K - $197K | Dec 16 | <a href="https://jobs.ashbyhq.com/meridianlink/47991366-348b-475b-968a-09c7b41c154d" rel="nofollow">Apply</a> |
 | **Yobi** | [Software Engineer - Platform (Lead)](https://jobseveryhour.com/job/software-engineer-platform-lead-yobi/) | Remote (US + Canada Only) | — | Dec 16 | <a href="https://jobs.ashbyhq.com/yobi/bfd40f1e-0280-4ce3-8b93-7a48cefe0efc" rel="nofollow">Apply</a> |
-| **C5MI Insight** | [Senior SAP Security Administrator](https://jobseveryhour.com/job/senior-sap-security-administrator-c5mi-insight/) | Remote - United States | $110K - $140K | Dec 16 | <a href="https://job-boards.greenhouse.io/c5miinsightllc/jobs/4556265009" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -439,6 +436,8 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Workiva** | [Senior Software Engineer, Growth Engineering](https://jobseveryhour.com/job/senior-software-engineer-growth-engineering-workiva/) | USA - Remote | $111K - $180K | Jan 1 | <a href="https://workiva.wd503.myworkdayjobs.com/careers/job/USA---Remote/Senior-Software-Engineer--Growth-Engineering_R12849-1" rel="nofollow">Apply</a> |
+| **Volga Partners** | [QA Tester (Testing)](https://jobseveryhour.com/job/qa-tester-testing-volga-partners/) | Philippines · Remote | — | Jan 1 | <a href="https://apply.workable.com/j/C90404DAFC" rel="nofollow">Apply</a> |
 | **Remarcable** | [Solutions Architect (Post-Sales)](https://jobseveryhour.com/job/solutions-architect-post-sales-remarcable/) | Remote - United States | $135K - $165K | Dec 31 | <a href="https://jobs.ashbyhq.com/remarcable-inc/18990f00-0ebe-4221-bba8-1958d1740115" rel="nofollow">Apply</a> |
 | **Granted** | [Automation Engineer](https://jobseveryhour.com/job/automation-engineer-granted/) | Remote - Continental US | $170K - $220K | Dec 31 | <a href="https://jobs.ashbyhq.com/granted/808749cf-998f-4afc-9d08-3bbb449b50f3" rel="nofollow">Apply</a> |
 | **GeneDx** | [Salesforce Developer](https://jobseveryhour.com/job/salesforce-developer-genedx/) | Remote | $128K - $179K | Dec 31 | <a href="https://genedx.com/careers/openings?gh_jid=4767726005" rel="nofollow">Apply</a> |
@@ -446,6 +445,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Astera Institute** | [Senior Product Engineer, Discourse Graphs](https://jobseveryhour.com/job/senior-product-engineer-discourse-graphs-astera/) | Remote | $120K - $215K | Dec 31 | <a href="https://jobs.ashbyhq.com/astera/6fa7a859-2bdd-4d29-aad0-0004c9caee2d" rel="nofollow">Apply</a> |
 | **European Dynamics** | [Senior Software Engineer](https://jobseveryhour.com/job/senior-software-engineer-european-dynamics/) | Athens, Attica, Greece · Remote | — | Dec 31 | <a href="https://apply.workable.com/j/CE7DE98369" rel="nofollow">Apply</a> |
 | **GE Aerospace** | [Staff Software Engineer](https://jobseveryhour.com/job/staff-software-engineer-ge-aerospace/) | Livonia, Michigan, United States of America; Evendale, Ohio, United States of America; Remote, United States of America | $114K - $152K | Dec 31 | <a href="https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Livonia/Staff-Software-Engineer_R5044716-2" rel="nofollow">Apply</a> |
+| **Advocate Health** | [Workday Software Engineer](https://jobseveryhour.com/job/workday-software-engineer-advocate-health/) | Remote, United States | $38.20 - $57.30 an hour | Dec 31 | <a href="https://aah.wd115.myworkdayjobs.com/External/job/Remote/Workday-Software-Engineer_R293201" rel="nofollow">Apply</a> |
 | **VetsEZ** | [Software Product Engineer (Remote Opportunity)](https://jobseveryhour.com/job/software-product-engineer-remote-opportunity-vetsez-6/) | Houston, Texas, United States; Charlotte, North Carolina, United States · Remote · and 3 more | — | Dec 31 | <a href="https://vetsez.breezy.hr/p/424426e2404c01-software-product-engineer-remote-opportunity" rel="nofollow">Apply</a> |
 | **European Dynamics** | [Junior Business Analyst/Software Tester fluent in French](https://jobseveryhour.com/job/junior-business-analyst-software-tester-fluent-in-french-european-dynamics/) | Crete, Greece · Remote | — | Dec 31 | <a href="https://apply.workable.com/j/97BD796FE1" rel="nofollow">Apply</a> |
 | **European Dynamics** | [Junior QA Engineer](https://jobseveryhour.com/job/junior-qa-engineer-european-dynamics/) | Thessaloniki, Central Macedonia, Greece · Remote | — | Dec 31 | <a href="https://apply.workable.com/j/9EA96685B7" rel="nofollow">Apply</a> |
@@ -480,6 +480,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **EverCommerce** | [EverPro - Senior Software Engineer - Lifecycle Growth](https://jobseveryhour.com/job/everpro-senior-software-engineer-lifecycle-growth-evercommerce/) | Remote (Canada) | CA$130K | Dec 29 | <a href="https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers/job/Remote-Canada/Invoice-Simple---Senior-Software-Engineer---Lifecycle-Growth_R-106639" rel="nofollow">Apply</a> |
 | **EverCommerce** | [EverHealth - Staff Software Engineer (Remote, US)](https://jobseveryhour.com/job/everhealth-staff-software-engineer-remote-us-evercommerce-2/) | Remote - US | $150K - $175K | Dec 29 | <a href="https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers/job/Remote--US/EverHealth---Staff-Software-Engineer--Remote--US-_R-106816" rel="nofollow">Apply</a> |
 | **EverCommerce** | [EverHealth - Senior Software Engineer (Remote, US)](https://jobseveryhour.com/job/everhealth-senior-software-engineer-remote-us-evercommerce/) | Remote - US | $125K - $150K | Dec 29 | <a href="https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers/job/Remote--US/EverHealth---Senior-Software-Engineer--Remote--US-_R-106801-1" rel="nofollow">Apply</a> |
+| **Bonterra** | [Software Engineer](https://jobseveryhour.com/job/software-engineer-bonterra/) | Remote, United States | $90K - $100K | Dec 29 | <a href="https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/Software-Engineer_R2026-0514" rel="nofollow">Apply</a> |
 | **Avantpage** | [Senior QA Engineer, Automation - Remote - LATAM](https://jobseveryhour.com/job/senior-qa-engineer-automation-remote-latam-avantpage/) | LATAM, Mexico · Remote | — | Dec 29 | <a href="https://avantpage.bamboohr.com/careers/225" rel="nofollow">Apply</a> |
 | **Storage.ae** | [QA Engineer](https://jobseveryhour.com/job/qa-engineer-storage-ae/) | Remote | — | Dec 29 | <a href="https://storageae.applytojob.com/apply/CH98V2n94c/QA-Engineer" rel="nofollow">Apply</a> |
 | **VivSoft Technologies** | [QA Test Engineer](https://jobseveryhour.com/job/qa-test-engineer-vivsoft-technologies/) | Remote, United States | $120K - $130K | Dec 29 | <a href="https://vivsofttechnologiesfa.applytojob.com/apply/FkTSaWbbXW/QA-Test-Engineer" rel="nofollow">Apply</a> |
@@ -513,7 +514,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **JoVE** | [LMS Integration Specialist](https://jobseveryhour.com/job/lms-integration-specialist-jove/) | India · Remote | — | Dec 24 | <a href="https://apply.workable.com/j/5EE62B72A4" rel="nofollow">Apply</a> |
 | **JoVE** | [LMS Integration Specialist (LATAM)](https://jobseveryhour.com/job/lms-integration-specialist-latam-jove/) | Argentina · Remote | — | Dec 24 | <a href="https://apply.workable.com/j/E529150DF9" rel="nofollow">Apply</a> |
 | **Talentuch** | [MS D365 BC Solutions Architect](https://jobseveryhour.com/job/ms-d365-bc-solutions-architect-talentuch/) | Chicago, Illinois, Соединенные Штаты Америки · Remote | — | Dec 24 | <a href="https://talentuch.breezy.hr/p/4e2b518053c5-ms-d365-bc-solutions-architect" rel="nofollow">Apply</a> |
-| **ModMed Technologies** | [NetSuite Engineer](https://jobseveryhour.com/job/netsuite-engineer-modmed-technologies/) | Remote - USA | — | Dec 24 | <a href="https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/NetSuite-Engineer_R5476" rel="nofollow">Apply</a> |
 | **CKH** | [Senior Accountant GL – Month-End Close & GR/IR (SAP)](https://jobseveryhour.com/job/senior-accountant-gl-month-end-close-gr-ir-sap-ckh-2/) | Buenos Aires, Argentina · Remote | — | Dec 24 | <a href="https://ckh-group.breezy.hr/p/cf9ff4932b04-senior-accountant-gl-month-end-close-gr-ir-sap" rel="nofollow">Apply</a> |
 | **Berkeley Research Group** | [ServiceNow Administrator](https://jobseveryhour.com/job/servicenow-administrator-thinkbrg-com/) | Remote - Washington, DC; Emeryville, CA; Chicago, IL | — | Dec 24 | <a href="https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Remote---Washington-DC/ServiceNow-Administrator_JR101328" rel="nofollow">Apply</a> |
 | **Aegis Ventures** | [QA Coordinator](https://jobseveryhour.com/job/qa-coordinator-aegis-ventures/) | Remote within the U.S. | $80K - $90K | Dec 23 | <a href="https://job-boards.greenhouse.io/aegisventures/jobs/4738527006" rel="nofollow">Apply</a> |
@@ -651,6 +651,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **cFocus Software** | [Mid-Level Application Developer - DHS](https://jobseveryhour.com/job/mid-level-application-developer-dhs-cfocus-software/) | Remote | — | Dec 17 | <a href="https://cfocussoftware.applytojob.com/apply/iybatrKUXx/MidLevel-Application-Developer-DHS" rel="nofollow">Apply</a> |
 | **DRT Strategies** | [GIS Application Developer](https://jobseveryhour.com/job/gis-application-developer-drt-strategies-2/) | Remote | $45 - $60 an hour | Dec 17 | <a href="https://drtstrategies.applytojob.com/apply/TV8WF93Z88/GIS-Application-Developer" rel="nofollow">Apply</a> |
 | **Lawelawe Defense** | [Software Engineer - Associate](https://jobseveryhour.com/job/software-engineer-associate-lawelawe-defense/) | Remote | — | Dec 17 | <a href="https://lawelawedefenseinc.applytojob.com/apply/0XeNfdajIV/Software-Engineer-Associate" rel="nofollow">Apply</a> |
+| **Bonterra** | [EA-Senior Software Engineer](https://jobseveryhour.com/job/ea-senior-software-engineer-bonterra-2/) | Remote, United States | $96K - $125K | Dec 17 | <a href="https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/EA-Senior-Software-Engineer_R2026-0501-1" rel="nofollow">Apply</a> |
 | **McKesson** | [Software Engineer - Finance Systems](https://jobseveryhour.com/job/software-engineer-finance-systems-mckesson/) | Richmond, Virginia, United States; Remote | $102K - $170K | Dec 17 | <a href="https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-VA-Richmond/Software-Engineer---Finance-Systems_JR0158752" rel="nofollow">Apply</a> |
 | **Belle** | [Sr. Product Engineer - Growth & Member Experience, Fully Remote](https://jobseveryhour.com/job/sr-product-engineer-growth-member-experience-fully-remote-belle-llc/) | Raleigh, North Carolina, United States · Remote | — | Dec 17 | <a href="https://apply.workable.com/j/5D8333D2DB" rel="nofollow">Apply</a> |
 | **Petco** | [IT QA Engineer](https://jobseveryhour.com/job/it-qa-engineer-petco/) | Remote - Mexico | — | Dec 17 | <a href="https://petco.wd504.myworkdayjobs.com/External/job/Remote---Mexico/IT-QA-Engineer_R388134" rel="nofollow">Apply</a> |
@@ -660,7 +661,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **First American’s** | [Associate Business Systems Analyst (Remote)](https://jobseveryhour.com/job/associate-business-systems-analyst-remote-first-american-s/) | Remote, California, United States | $26.88 - $35.82 an hour | Dec 17 | <a href="https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/USA-California-Remote/Associate-Business-Systems-Analyst--Remote-_R059930-1" rel="nofollow">Apply</a> |
 | **Nordson** | [Sr. Application Engineer - Interventional Devices](https://jobseveryhour.com/job/sr-application-engineer-interventional-devices-halkey-roberts/) | Remote, Minnesota, United States | — | Dec 17 | <a href="https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Minnesota---Remote/Sr-Application-Engineer---Interventional-Devices_REQ53047" rel="nofollow">Apply</a> |
 | **Amae Health** | [Staff Software Engineer - Applications](https://jobseveryhour.com/job/staff-software-engineer-applications-amae-health/) | Remote and/or San Francisco, CA | $185K - $210K | Dec 16 | <a href="https://job-boards.greenhouse.io/amaehealth/jobs/4552409009" rel="nofollow">Apply</a> |
-| **Sparksoft Corporation** | [SDET](https://jobseveryhour.com/job/sdet-sparksoft-corporation-2/) | Remote/Hybrid if local to Maryland | — | Dec 16 | <a href="https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5328511007" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
