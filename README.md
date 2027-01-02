@@ -2,7 +2,7 @@
 
 Remote software engineering jobs at companies hiring now. Check each job for the countries or time zones it accepts.
 
-**9,401 open · 586 of the newest below · updated January 1, 2027**
+**9,395 open · 586 of the newest below · updated January 2, 2027**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/remote/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -14,13 +14,13 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | Section | Jobs |
 | --- | --- |
 | [AI, machine learning and data](#ai-machine-learning-and-data) | 99 |
-| [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 81 |
+| [DevOps, cloud, platform and security](#devops-cloud-platform-and-security) | 80 |
 | [Full stack](#full-stack) | 33 |
 | [Frontend](#frontend) | 17 |
 | [Backend](#backend) | 55 |
 | [Mobile](#mobile) | 14 |
 | [Engineering managers and leads](#engineering-managers-and-leads) | 62 |
-| [Software engineering](#software-engineering) | 225 |
+| [Software engineering](#software-engineering) | 226 |
 
 ## AI, machine learning and data
 
@@ -212,7 +212,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **ImagineX Consulting** | [Principal Site Reliability Engineer](https://jobseveryhour.com/job/principal-site-reliability-engineer-imaginex-consulting/) | Remote, United States | — | Dec 17 | <a href="https://imaginexdigital.applytojob.com/apply/xkaN07GjCC/Principal-Site-Reliability-Engineer" rel="nofollow">Apply</a> |
 | **Oshkosh Corporation** | [Cybersecurity Engineer Principal](https://jobseveryhour.com/job/cybersecurity-engineer-principal-oshkosh-corporation/) | Oshkosh, Wisconsin, United States; Remote, United States | $136K - $242K | Dec 17 | <a href="https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Cybersecurity-Engineer-Principal_R52355" rel="nofollow">Apply</a> |
 | **MeridianLink** | [Staff Software Engineer - Core Lending Platform](https://jobseveryhour.com/job/staff-software-engineer-core-lending-platform-meridianlink/) | US Remote | $126K - $197K | Dec 16 | <a href="https://jobs.ashbyhq.com/meridianlink/47991366-348b-475b-968a-09c7b41c154d" rel="nofollow">Apply</a> |
-| **Yobi** | [Software Engineer - Platform (Lead)](https://jobseveryhour.com/job/software-engineer-platform-lead-yobi/) | Remote (US + Canada Only) | — | Dec 16 | <a href="https://jobs.ashbyhq.com/yobi/bfd40f1e-0280-4ce3-8b93-7a48cefe0efc" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -436,8 +435,8 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **The Better Money Company** | [Trading Systems Engineer](https://jobseveryhour.com/job/trading-systems-engineer-the-better-money-company/) | New York City, Remote | $175K - $225K | Jan 1 | <a href="https://jobs.ashbyhq.com/bettermoney/3b35aa9c-b3ba-46b2-93a4-970aad81ee09" rel="nofollow">Apply</a> |
 | **Workiva** | [Senior Software Engineer, Growth Engineering](https://jobseveryhour.com/job/senior-software-engineer-growth-engineering-workiva/) | USA - Remote | $111K - $180K | Jan 1 | <a href="https://workiva.wd503.myworkdayjobs.com/careers/job/USA---Remote/Senior-Software-Engineer--Growth-Engineering_R12849-1" rel="nofollow">Apply</a> |
-| **Volga Partners** | [QA Tester (Testing)](https://jobseveryhour.com/job/qa-tester-testing-volga-partners/) | Philippines · Remote | — | Jan 1 | <a href="https://apply.workable.com/j/C90404DAFC" rel="nofollow">Apply</a> |
 | **Remarcable** | [Solutions Architect (Post-Sales)](https://jobseveryhour.com/job/solutions-architect-post-sales-remarcable/) | Remote - United States | $135K - $165K | Dec 31 | <a href="https://jobs.ashbyhq.com/remarcable-inc/18990f00-0ebe-4221-bba8-1958d1740115" rel="nofollow">Apply</a> |
 | **Granted** | [Automation Engineer](https://jobseveryhour.com/job/automation-engineer-granted/) | Remote - Continental US | $170K - $220K | Dec 31 | <a href="https://jobs.ashbyhq.com/granted/808749cf-998f-4afc-9d08-3bbb449b50f3" rel="nofollow">Apply</a> |
 | **GeneDx** | [Salesforce Developer](https://jobseveryhour.com/job/salesforce-developer-genedx/) | Remote | $128K - $179K | Dec 31 | <a href="https://genedx.com/careers/openings?gh_jid=4767726005" rel="nofollow">Apply</a> |
@@ -614,6 +613,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **EverCommerce** | [EverHealth - Software Engineer (Remote, US)](https://jobseveryhour.com/job/everhealth-software-engineer-remote-us-evercommerce/) | Remote - US | $130K - $150K | Dec 18 | <a href="https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers/job/Remote--US/EverHealth---Software-Engineer--Remote--US-_R-106799" rel="nofollow">Apply</a> |
 | **McKesson** | [Software Developer](https://jobseveryhour.com/job/software-developer-mckesson-3/) | Richmond, Virginia, United States; Irving, Texas, United States; Remote | $104K - $172K | Dec 18 | <a href="https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Richmond-Metro/Software-Developer_JR0149395" rel="nofollow">Apply</a> |
 | **Inspired Thinking Group (ITG)** | [Automation Tester (3 month contract)](https://jobseveryhour.com/job/automation-tester-3-month-contract-inspired-thinking-group-itg/) | United Kingdom · Remote | — | Dec 18 | <a href="https://apply.workable.com/j/9825E3DAFF" rel="nofollow">Apply</a> |
+| **VetsEZ** | [Automation Test Engineer (Remote Opportunity)](https://jobseveryhour.com/job/test-engineer-remote-opportunity-vetsez/) | Dallas, Texas, United States; Tampa, Florida, United States · Remote | — | Dec 18 | <a href="https://vetsez.breezy.hr/p/6ee2a9ce14a101-automation-test-engineer-remote-opportunity" rel="nofollow">Apply</a> |
 | **Azumo** | [QA Automation Engineer - Latin America - Remote](https://jobseveryhour.com/job/qa-automation-engineer-latin-america-remote-azumo/) | Santiago, Santiago Metropolitan Region, Chile · Remote | — | Dec 18 | <a href="https://apply.workable.com/j/643969844B" rel="nofollow">Apply</a> |
 | **NiyamIT** | [Senior Geospatial Technical Architect](https://jobseveryhour.com/job/senior-geospatial-technical-architect-niyamit/) | Fairfax, Virginia, United States · Remote | — | Dec 18 | <a href="https://niyamit.bamboohr.com/careers/471" rel="nofollow">Apply</a> |
 | **Gritter Francona** | [Business Information Architect](https://jobseveryhour.com/job/business-information-architect-gritter-francona/) | Texas, United States · Remote | — | Dec 18 | <a href="https://apply.workable.com/j/FF576C9AE8" rel="nofollow">Apply</a> |
